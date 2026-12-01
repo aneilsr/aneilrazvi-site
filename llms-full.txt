@@ -2,6 +2,84 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## The One-Click Accessibility Fix I'll Never Use
+
+Sidenote no. 05 · 2026-12-01 · https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html
+
+Sidenote. There is a product that promises to make any website accessible by pasting in a single line of code. It is called an accessibility overlay. I build products for disabled people, and I will not use one. Here is the honest reason.
+
+The pitch is irresistible if you are busy. Accessibility is real work, it takes time, and here is a widget that says: paste this, and a little robot will detect the problems and fix them automatically, on the fly, for every visitor. One line. Done. Compliant. Move on.
+
+The trouble is that the people these overlays claim to help are, by and large, the people who most dislike them. Many users who rely on screen readers and other assistive technology find that overlays get in the way of the tools they already use and trust, sometimes making a site harder to use, not easier. When you build for a community, "the thing that community keeps asking you not to do" is a strong signal, and this is one of them. There have also been real legal and reputational consequences for companies that leaned on overlays instead of doing the underlying work.
+
+But the deepest reason is simpler. An overlay is a promise that you can bolt accessibility on at the end, from the outside, without changing how you built the thing. And that promise is false. Accessibility is not a layer you spray over a finished product. It is decisions you make while you build: how you structure a page, how you label a control, whether someone can operate it without a mouse, whether the text has enough contrast to actually be read. A widget cannot retrofit good decisions you did not make. It can only paper over them, and the people it is papering over for can feel the paper.
+
+There is a phrase from the disability community that governs all of this: nothing about us without us. The one-click overlay is the opposite of that. It is a company deciding, on disabled people's behalf and without asking them, that a shortcut is good enough. The people it claims to serve have said, clearly and repeatedly, that it is not.
+
+The real fix has no shortcut. That is not a bug. That is the job.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+I speak about building inclusive products → aneilrazvi.com/speaking.html
+
+---
+
+## How to See the Wires in a Demo
+
+Issue no. 13 · 2026-11-24 · https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html
+
+A demo is a magic trick. Not a dishonest one, necessarily. But like a magic trick, you are being shown exactly what is meant to work, from exactly the right angle, and nothing else. If you are paying for the thing, hiring the person, or investing in the company, your job is to see the wires.
+
+This matters more than ever, because it has never been easier to make something look finished. A polished screen, a smooth click-through, an AI-built prototype that demos beautifully, none of that tells you whether the thing actually holds up when a real person uses it in a real, messy way. Looks-done and is-done have drifted very far apart, and the gap is where money gets lost.
+
+You do not need to be technical to check. You need to ask to touch the wires yourself:
+
+Can I drive? Take the mouse. A demo is the happy path performed for you. The moment you steer, you leave the script, and the script is where all the polish lives.
+
+Do the thing twice. Real products survive being used again. Ask them to repeat the exact flow they just showed you. Watch whether it is as smooth the second time.
+
+What happens if I do it wrong? Type the bad input. Leave the field blank. A real thing has thought about the mistake. A performance falls apart at the first wrong move.
+
+Show me the boring part. Anyone can demo the exciting screen. Ask to see signing in, or getting your data out, or what happens when the internet drops. The unglamorous parts are where the real work either exists or doesn't.
+
+Is this real data or a picture of data? Sometimes the impressive dashboard is a screenshot with no engine behind it. Ask them to change a number and watch it flow through.
+
+None of these are hostile questions. A person with a real thing will happily hand you the controls, because their thing survives being touched. A person with a performance will steer you back to the script, and that steering is the wire you were looking for.
+
+The instinct to trust a smooth demo is strong, especially when it is beautiful and the person is confident. Beautiful and confident is exactly what a good performance looks like. So slow down, take the controls, and do one clumsy thing. What happens next tells you more than the entire polished walkthrough did.
+
+Do not buy the trick. Ask to hold it.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+I run working sessions on exactly this with teams → aneilrazvi.com/work-with-me.html#workshop
+
+---
+
+## The First Feature I Didn't Think Of
+
+Issue no. 12 · 2026-11-17 · https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html
+
+For a long time, every idea in Cubby came from me. Every feature, every screen, every decision was some version of "here is what I think people need." That is normal when you are building alone. It is also a quiet trap, because you can spend months building a very confident guess.
+
+Then I did the thing I had been avoiding: I actually sat down and talked to the people I was building for. Caregivers of teens and adults with autism and intellectual and developmental disabilities. And in two separate conversations, without prompting, two of them asked for the same thing I had never once considered building.
+
+They wanted control over how the video itself looks and sounds. Not the library, not the safety, not the parental parts I had obsessed over. The picture and the sound. The ability to soften a display that is too bright, to hold the volume down, to make the whole experience gentler for a specific person on a specific day. To them this was not a nice extra. It was close to the point.
+
+I want to be honest about how that felt. It was the first feature request in this entire project's history that came from a real user instead of from my own head. And it was better than anything in my head, because it came from a lived reality I do not have. I had been building the walls of the room. They were telling me about the light in it.
+
+This is the argument for talking to real people, made as plainly as I can make it. Not because it is virtuous, though it is. Because you are guessing, and they are not. You can spend a month reasoning your way to a feature, or you can spend an afternoon and have someone hand you the one that actually matters, described in their own words, from their own life. One of those is a much better deal.
+
+The uncomfortable part is that you have to be willing to hear that the thing you were proud of is not the thing they need. I was proud of the safety architecture. They wanted to turn down the brightness. Both are true. But only one of those requests came from the person actually living with the problem, and when that happens, it wins.
+
+If you are building something and every idea in it still comes from you, that is the tell. Go find five real conversations. Let one of them surprise you. That surprise is the most valuable thing you will get all month.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+See what I'm building → cubbyplaylist.com
+
+---
+
 ## Follow It Past the Handoff
 
 Sidenote no. 07 · 2026-11-11 · https://aneilrazvi.com/blog/follow-it-past-the-handoff.html
@@ -33,6 +111,32 @@ At Omnitracs, we rode along in truck cabs, distribution yards and dispatch cente
 Now the AI part. If you build with AI, this matters more, not less. The AI will make your part faster, instantly and confidently. It is not going to walk down the hall and ask who has to clean up after it. That walk is on you. More and more, that walk is the job.
 
 So I'm done apologizing for the weird résumé. It's how I learned to walk down the hall.
+
+---
+
+## The Feature the Internet's Plumbing Wouldn't Allow
+
+Sidenote no. 04 · 2026-11-10 · https://aneilrazvi.com/blog/the-feature-the-internets-plumbing-wouldnt-allow.html
+
+Sidenote. A story about an ambitious feature, a wall I could not move, and the boring idea that turned out to be the real answer.
+
+For a lot of the people Cubby is built for, a sudden loud moment in a video is not a minor annoyance. It can be genuinely distressing. So I wanted to build something that felt obviously right: have the app watch the audio, notice when a video is about to spike, and gently smooth it out. Automatic protection from the jarring moments.
+
+I could not build it. Not because it was too hard for me, but because of how the web itself is put together.
+
+Here is the plain version. Cubby plays videos through YouTube's player, and that player runs in a kind of sealed room inside the app. For safety and privacy reasons, the web does not let my app reach into that sealed room. I cannot touch the actual sound as it plays. I cannot see the actual picture. The very wall that keeps that content safely separated from my app is the same wall that stopped me from reaching in to smooth the audio. There was no clever way around it, because the wall is the point.
+
+So the ambitious version was dead. And after all that, the feature that actually shipped was almost embarrassingly humble: a volume ceiling. You set a maximum, and nothing is ever allowed to play louder than that, no matter what the video does. It does not analyze anything. It does not predict spikes. It just refuses to let the sound past a line you drew.
+
+And it works. Not as magically as the version in my head, but it solves the real fear, which was "something is going to get suddenly, painfully loud." A hard ceiling makes that impossible. The unglamorous idea did the actual job.
+
+I have watched myself do this more than once now: fall in love with the sophisticated version of a feature, hit a wall that has nothing to do with my skill and everything to do with how the underlying system is built, and then discover that the humble version I almost dismissed was the answer the whole time.
+
+The lesson I keep relearning: the constraint is not the enemy of the good idea. Sometimes the constraint is the thing that finally points you at the good idea, by killing the impressive one. Build for the fear, not for the demo.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+See what I'm building → cubbyplaylist.com
 
 ---
 

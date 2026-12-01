@@ -2,6 +2,20 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-01 · Blog catches up (4 posts), talks strip, and a sync script so it stays current
+
+The blog had stopped at Sidenote 07 (11 Nov) while four pieces went out on LinkedIn, and Coming up still listed three of them.
+- Imported through build.py and v3ify: Sidenote 04 "The Feature the Internet's Plumbing Wouldn't Allow" (10 Nov), Issue 12 "The First Feature I Didn't Think Of" (17 Nov),
+  Issue 13 "How to See the Wires in a Demo" (24 Nov), Sidenote 05 "The One-Click Accessibility Fix I'll Never Use" (1 Dec). The 16 existing post pages
+  were regenerated too; their only changes are prev/next and Read more links (diffed: no meta or JSON-LD changes).
+- build.py: `meta_desc` override per post. Issue 10 uses it to keep its hand-fixed description (LinkedIn's own SEO line is clipped); the four new posts use their dek.
+- New `scripts/blog_sync.py <build-out>`: rewrites the hand-kept blog surfaces from posts.json, i.e. blog.html (count, Latest, list, Coming up), index.html (three newest),
+  llms.txt (Writing list) and sitemap.xml. Checked byte-identical to the live list, Latest feature and llms list on the old 16 posts before use; second run is a no-op.
+- Coming up now comes from `_source/linkedin-import/schedule.json` (Issues 14 to 16; Sidenote 06 held until both stores approve Cubby) and carries data-date;
+  a small script hides past dates in the browser and hides the box when it is empty.
+- blog.html: "Talks and conversations" strip under the Latest feature (Visory, Abdul Haseeb Asif, Go Fractional Demo Day, ROADS 177) with YouTube cover art
+  self-hosted in assets/talks/ (800x450), plus the Visory short "Stop Hiring Based on Résumés Alone". speaking.html: the Visory item links the short.
+
 ## 2026-12-01 · Speaking: The Visory Podcast episode
 
 Tyler Hart sent the direct YouTube link on 1 Dec ("How to Turn AI Into Real Business Results | Aneil Razvi", Visory AI channel, recorded 3 Nov).

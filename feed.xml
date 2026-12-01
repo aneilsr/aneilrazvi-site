@@ -6,7 +6,47 @@
   <atom:link href="https://aneilrazvi.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Designing and building real products with AI as a partner. The decisions, the trade-offs, and what actually ships.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 11 Nov 2026 06:19:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:23:40 +0000</lastBuildDate>
+  <item>
+    <title>The One-Click Accessibility Fix I&#x27;ll Never Use</title>
+    <link>https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html</guid>
+    <pubDate>Tue, 01 Dec 2026 13:04:23 +0000</pubDate>
+    <description>There is a product that promises to make any website accessible with one line of code. I build products for disabled people, and I will not use one.</description>
+    <category>Sidenotes</category>
+    <category>Accessibility</category>
+    <category>InclusiveDesign</category>
+    <category>Neurodiversity</category>
+    <category>DisabilityInclusion</category>
+    <category>WebDev</category>
+  </item>
+  <item>
+    <title>How to See the Wires in a Demo</title>
+    <link>https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html</guid>
+    <pubDate>Tue, 24 Nov 2026 13:05:08 +0000</pubDate>
+    <description>A demo shows you exactly what works and nothing else. How to tell a real thing from a good performance, even if you are not technical.</description>
+    <category>Building in the Open</category>
+    <category>workshop</category>
+    <category>Startups</category>
+    <category>Founders</category>
+    <category>AITools</category>
+    <category>ProductStrategy</category>
+    <category>VentureCapital</category>
+  </item>
+  <item>
+    <title>The First Feature I Didn&#x27;t Think Of</title>
+    <link>https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html</guid>
+    <pubDate>Tue, 17 Nov 2026 13:06:49 +0000</pubDate>
+    <description>The first feature request that came from a real user, not from me. Two people, in separate conversations, asked for the same thing.</description>
+    <category>Building in the Open</category>
+    <category>ProductDesign</category>
+    <category>UserResearch</category>
+    <category>BuildingInPublic</category>
+    <category>Accessibility</category>
+    <category>Startups</category>
+  </item>
   <item>
     <title>Follow It Past the Handoff</title>
     <link>https://aneilrazvi.com/blog/follow-it-past-the-handoff.html</link>
@@ -19,6 +59,19 @@
     <category>SystemsThinking</category>
     <category>AI</category>
     <category>Careers</category>
+  </item>
+  <item>
+    <title>The Feature the Internet&#x27;s Plumbing Wouldn&#x27;t Allow</title>
+    <link>https://aneilrazvi.com/blog/the-feature-the-internets-plumbing-wouldnt-allow.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/the-feature-the-internets-plumbing-wouldnt-allow.html</guid>
+    <pubDate>Tue, 10 Nov 2026 13:03:36 +0000</pubDate>
+    <description>I wanted to tame videos that suddenly get loud. The way the web is plumbed said no. The fix that worked was the humblest one on the list.</description>
+    <category>Sidenotes</category>
+    <category>ProductDesign</category>
+    <category>BuildingInPublic</category>
+    <category>Engineering</category>
+    <category>Accessibility</category>
+    <category>Startups</category>
   </item>
   <item>
     <title>Why &quot;Just a Small Change&quot; Is Never Small</title>

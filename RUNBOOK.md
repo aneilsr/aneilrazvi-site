@@ -19,6 +19,15 @@ The log of what shipped lives in CHANGELOG.md. Accounts and logins live in Aneil
    The first check right after READY can still be cached. Re-run once before calling it broken.
 5. Ping search engines: `bash scripts/indexnow.sh /page.html /other-page.html`.
 
+## New blog post (weekly, after the Tuesday issue goes out)
+1. Find the new pulse URL on the newsletter page (linkedin.com/newsletters/building-in-the-open-7488094002198753281/), save the logged-out HTML to `_source/linkedin-import/raw/`.
+2. Add its POSTS entry in `_source/linkedin-import/build.py` (slug, label, cover, dek and meta_desc from `schedule.json`), then
+   `cd _source/linkedin-import && python3 build.py raw ../../_to_delete/bb && python3 v3ify.py ../../_to_delete/bb/blog ../../_to_delete/bb/v3`.
+3. Copy `_to_delete/bb/v3/*.html` to `blog/`, and `feed.xml`, `llms-full.txt` to the root. Diff the old pages: only link lists should change.
+4. `python3 scripts/blog_sync.py _to_delete/bb` updates blog.html, index.html, llms.txt and sitemap.xml. Then the usual ship loop and IndexNow.
+5. When `blog_sync.py` says "nothing scheduled", the next batch of issues needs adding to `schedule.json`.
+Talks: the "Talks and conversations" strip on blog.html is hand-kept (4 cards, newest first, covers in assets/talks/ at 800x450); add new talks to speaking.html first.
+
 ## SEO and GEO
 - Audit everything: `python3 scripts/seo_audit.py` (titles, descriptions, canonicals, Open Graph, JSON-LD, H1s, alts, sitemap, links).
   Expected noise: build/* pages report "canon"/"not in sitemap" (they are canonical without .html), and links to build/* look broken
