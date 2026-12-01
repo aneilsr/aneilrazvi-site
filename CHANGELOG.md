@@ -2,6 +2,13 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-01 · Speaking: The Visory Podcast episode
+
+Tyler Hart sent the direct YouTube link on 1 Dec ("How to Turn AI Into Real Business Results | Aneil Razvi", Visory AI channel, recorded 3 Nov).
+- speaking.html: new timeline item (Tue 3 Nov 2026, newest first), the FAQ answer "Does he do podcasts and panels?" (visible and JSON-LD) leads with it,
+  and the appearances ItemList gains a PodcastEpisode at position 1 (no upload date claimed; YouTube watch page not readable from the session).
+- llms.txt: Recent appearances leads with the episode. sitemap.xml: speaking.html lastmod 2026-12-01.
+
 ## 2026-11-27 · The path: four parts, the free kit, Cubby and Smooshdoku proof pages, teams by consult
 
 Aneil approved the four-part path on 27 Nov (four parts in order, the hook, 1:1s at Parts 1, 3 and 4, "free kit" and
