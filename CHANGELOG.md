@@ -2,6 +2,17 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-04 · Fractional page: Field note 02, "Should we cut design to pay for AI?"
+
+Aneil asked for the "cutting design to fund AI is a fix that fails" idea on the fractional page (4 Dec), using his version of the loop.
+- fractional-head-of-design.html: new Field note 02 (anchor #cut-design), newest first above Field note 01. Cites the HBR piece
+  (Benedict Sheppard, 2 Dec 2026) with a link, then a three-row loop figure (quick fix in weeks, what follows in quarters, the bill later),
+  the trust angle, "pay for the cut twice", and First Look ($2,500) plus fractional as the way out. Figure stacks vertically under 560px.
+- "Why AI products need a design lead" gains one line linking to #cut-design.
+- FAQPage JSON-LD gains "Should a company cut design to pay for AI?" (JSON parsed clean). llms.txt fractional paragraph names Field note 02.
+- sitemap.xml: fractional page lastmod 2026-12-04.
+- Preview proof (Playwright, local server, cloud session): 1280px and 390px, no horizontal scroll, no page errors.
+
 ## 2026-12-01 · Blog catches up (4 posts), talks strip, and a sync script so it stays current
 
 The blog had stopped at Sidenote 07 (11 Nov) while four pieces went out on LinkedIn, and Coming up still listed three of them.
