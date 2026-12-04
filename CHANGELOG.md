@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-04 · Speaking: "Featured by" Go Fractional (Demo Day clip on LinkedIn)
+
+Go Fractional posted a branded clip of Aneil's Demo Day segment on 4 Dec ("Spec-Driven Design: Know Your Guardrails"). Aneil asked for it on the site, with a screenshot showing other companies featuring him.
+
+- speaking.html: new "Featured by" band (#featured-by) between the AIGA featured appearance and the talks timeline. Copy on the left, the screenshot on the right (stacks image-first under 900px), linking to the post. The 22 Oct Demo Day timeline item points to it.
+- assets/speaking/featured-go-fractional-2026-12-04.jpg: 1104x1408 JPEG (about 160 KB), captured from LinkedIn's public embed of the post with headless Chrome at 2x, cropped above the reaction counts.
+- build/cubby.html: "Out in public" line links the clip. llms.txt: the Demo Day appearance names the clip and the post URL.
+- sitemap.xml: speaking.html and build/cubby lastmod 2026-12-04.
+
 ## 2026-12-04 · Fractional page: Field note 02, "Should we cut design to pay for AI?"
 
 Aneil asked for the "cutting design to fund AI is a fix that fails" idea on the fractional page (4 Dec), using his version of the loop.
