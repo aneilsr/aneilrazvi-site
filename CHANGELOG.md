@@ -2,6 +2,13 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-07 · Summit VIP page: a way back after clicking around
+
+Aneil found that once a VIP clicked anywhere off /build/summit-vip, nothing on the site led back to it (only the browser's Back button), because the page is unlisted on purpose.
+- New assets/v3/vip-return.js. Opening the VIP page remembers it in that browser (localStorage key arz_summit_vip, wrapped in try/catch) until the offer ends (1 Feb 2027, midnight CT). After that, course pages show a "Your VIP offer" tab first in the course menu, and every other page shows a small "Back to your VIP offer" pill bottom left. Visitors who never opened the VIP page see nothing, so it stays unlisted (still noindex, still out of the sitemap).
+- build/summit-vip.html: its course menu now has its own "Your VIP offer" tab marked current, styled like every other current tab (white text, gold underline). It was wrongly marking "The path" as the current page. The menu button on this page is now "Book Level Two, $47" (jumps to #level-two) instead of "See the path", so the loudest button keeps VIPs on the offer.
+- The script is loaded after analytics.js on 54 pages (root, build/*, blog/*). build-v2.html and idea-map.html have no analytics tag and were left alone. _source/linkedin-import/build.py templates carry the tag so regenerated blog pages keep it.
+
 ## 2026-12-04 · Speaking: "Featured by" Go Fractional (Demo Day clip on LinkedIn)
 
 Go Fractional posted a branded clip of Aneil's Demo Day segment on 4 Dec ("Spec-Driven Design: Know Your Guardrails"). Aneil asked for it on the site, with a screenshot showing other companies featuring him.
