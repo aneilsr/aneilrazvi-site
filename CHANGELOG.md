@@ -2,6 +2,17 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-07 · Course area: one path in four parts, and a Choose your parts panel
+
+Aneil approved the restructure from the Course Area Map (Résumé project, COURSE-STRUCTURE-2026-12-07): the four-part path is the only top level, every part gets a page, and the online course will drop into the same four parts.
+- build.html is now the path-led front door (was the Overview); /build/path and /build/how-it-works redirect to it (308 in vercel.json), and the files are removed. build-v2.html is removed and redirects too.
+- New part pages: build/sketch-and-test, build/build-with-ai, build/launch (Part 1 stays build/one-source-of-truth). Each: what you do, what you bring, what you leave with, ways in (live, online, 1:1) and the next part.
+- Course menu everywhere: The path · 1 Vision · 2 Sketch & test · 3 Build with AI · 4 Launch · Teams · FAQ. If I Had AI Then moved to the Work With Me menu (its page now shows that menu; main nav marks Work With Me).
+- assets/reserve.js v2, "Choose your parts": rows are Parts 2 to 4 with a format switch (live, at home, online, workshop), Part 1 points to the free kit, seat counters only for a live format with a date, entry-check nudges, a whole-path-online option ($397), and leads saved as part-format keys (m2-live, m3-online...) plus the older keys /api/lead already writes emails for. Old openers and hashes still work. v1 kept in _to_delete/.
+- api/lead.js: labels for the new keys, a short "parts you picked, online" paragraph, "all four parts" wording, path links to build.html.
+- One set of four documents: Paper to AI now says Vision, Decisions and Validation come from Part 1, Rules go in the instructions, and Backlog and Parking lot are Part 3 working files. FAQ and Teams say parts instead of steps.
+- sitemap.xml, llms.txt updated. "Reserve a seat" labels are now "Choose your parts".
+
 ## 2026-12-07 · Summit VIP page: a way back after clicking around
 
 Aneil found that once a VIP clicked anywhere off /build/summit-vip, nothing on the site led back to it (only the browser's Back button), because the page is unlisted on purpose.

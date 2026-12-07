@@ -121,3 +121,8 @@
 .pth-qs summary{cursor:pointer;color:var(--heading);font-weight:600}
 .pth-qs p{margin:10px 0 0;color:var(--body)}
 .pth-qs a{color:var(--ca-text)}
+
+/* 7 Dec 2026: three ways in (live, online, 1:1) */
+@media (min-width:960px){.pth-who.three{grid-template-columns:repeat(3,1fr)}}
+.pth-who p a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.pth-note .btn{margin-left:8px}

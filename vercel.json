@@ -46,10 +46,6 @@
       "destination": "/api/go?s=kit"
     },
     {
-      "source": "/build/how-it-works",
-      "destination": "/build/how-it-works.html"
-    },
-    {
       "source": "/build/faq",
       "destination": "/build/faq.html"
     },
@@ -66,10 +62,6 @@
       "destination": "/build/paper-to-ai.html"
     },
     {
-      "source": "/build/path",
-      "destination": "/build/path.html"
-    },
-    {
       "source": "/build/one-source-of-truth",
       "destination": "/build/one-source-of-truth.html"
     },
@@ -84,6 +76,18 @@
     {
       "source": "/build/summit-vip",
       "destination": "/build/summit-vip.html"
+    },
+    {
+      "source": "/build/sketch-and-test",
+      "destination": "/build/sketch-and-test.html"
+    },
+    {
+      "source": "/build/build-with-ai",
+      "destination": "/build/build-with-ai.html"
+    },
+    {
+      "source": "/build/launch",
+      "destination": "/build/launch.html"
     }
   ],
   "headers": [
@@ -107,6 +111,33 @@
           "value": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/build/path",
+      "destination": "/build.html",
+      "permanent": true
+    },
+    {
+      "source": "/build/path.html",
+      "destination": "/build.html",
+      "permanent": true
+    },
+    {
+      "source": "/build/how-it-works",
+      "destination": "/build.html#parts",
+      "permanent": true
+    },
+    {
+      "source": "/build/how-it-works.html",
+      "destination": "/build.html#parts",
+      "permanent": true
+    },
+    {
+      "source": "/build-v2.html",
+      "destination": "/build.html",
+      "permanent": true
     }
   ]
 }

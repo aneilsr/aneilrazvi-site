@@ -110,3 +110,13 @@ html.rsv-locked,html.rsv-locked body{overflow:hidden}
 }
 @media (max-width:380px){ .rsv-stepper{flex-wrap:wrap} }
 @media (prefers-reduced-motion: reduce){ .rsv-drawer,.rsv-scrim{transition:none} .rsv-n2.rsv-tick{animation:none} }
+/* v2 (7 Dec 2026): Part 1 note, format switch per part, whole-path link */
+.rsv-free{border:1.5px dashed var(--r-line-strong);border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:.86rem;line-height:1.5;color:var(--r-body)}
+.rsv-free b{color:var(--r-heading)}
+.rsv-free a{color:var(--r-accent);font-weight:600;text-underline-offset:2px}
+.rsv-fmts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 4px}
+.rsv-fmts button{font:600 .78rem/1 'Inter',sans-serif;padding:8px 12px;border-radius:999px;border:1.5px solid var(--r-line-strong);background:var(--r-surface);color:var(--r-body);cursor:pointer;min-height:34px}
+.rsv-fmts button[aria-pressed="true"]{background:var(--r-pick);border-color:var(--r-pick);color:var(--r-check)}
+.rsv-fmts button:focus-visible{outline:2px solid var(--r-accent);outline-offset:2px}
+.rsv-whole{margin:10px 0 0}
+.rsv-need{color:var(--r-body)}

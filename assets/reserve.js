@@ -1,24 +1,40 @@
-/* Reserve panel for AI, Built On Paper.
-   Load it on any page (with /assets/reserve.css) and every "Reserve" button opens the panel right there:
-   - any element with data-open="paper-day" | "paper-day-home" | "build-cohort" | "self-paced"
-   - any link to /build.html#reserve, #seat, #reserve-home, #reserve-build or #reserve-self
-   - arriving on a page with one of those hashes
-   SEATS below is the one place seat counts and dates live. The course page reads it too. */
+/* "Choose your parts" panel for AI, Built On Paper (v2, 7 Dec 2026).
+   The course is one path in four parts. Each part can be taken live, online or 1:1, alone or with others.
+   Part 1 is free (the kit), so the panel points to it instead of holding a seat for it.
+   Load it with /assets/reserve.css. It opens from:
+   - any element with data-open="m2" | "m3" | "m4" | "path" (the whole path online), or the older
+     "paper-day" | "paper-day-home" | "build-cohort" | "self-paced"
+   - any link to /build.html#reserve (also #seat, #choose, #reserve-home, #reserve-build, #reserve-self)
+   SEATS is the one place seat counts and dates live. Counters only show once a date is set. */
 (function(){
   "use strict";
   if(window.AneilReserve) return;
 
-  /* Update "taken" as seats sell. Set "date" (for example "2026-11-14") when a date is booked:
-     the cards and this panel switch from "date coming soon" to the date and a countdown of days to go. */
+  /* Set "date" (for example "2027-01-16") when a live date is booked, and update "taken" as seats sell. */
   var SEATS = {
-    "paper-day":    { total: 12, taken: 0, date: null },
-    "build-cohort": { total: 8,  taken: 0, date: null }
+    "m2-live": { total: 12, taken: 0, date: null },   /* Sketch to Ship room */
+    "m3-live": { total: 8,  taken: 0, date: null }    /* Build cohort */
   };
-  var PRICES = { "paper-day": 99, "paper-day-home": 0, "build-cohort": 897, "self-paced": 397 };
-  var NAMES = { "paper-day": "Sketch to Ship", "paper-day-home": "Sketch to Ship at home", "build-cohort": "Build cohort", "self-paced": "Self-paced" };
-  var CAP = { "paper-day": 6, "build-cohort": 4 };   /* most seats one person can hold at once */
-  var ORDER = ["paper-day","build-cohort","self-paced"];
-  var HASH = { "#reserve":"paper-day", "#seat":"paper-day", "#reserve-home":"paper-day-home", "#reserve-build":"build-cohort", "#reserve-self":"self-paced" };
+  var CAP = { "m2-live": 6, "m3-live": 4 };            /* most seats one person can hold at once */
+  /* [format key, button label, product name, price shown, small line under the price, detail line] */
+  var MODS = {
+    m2: { name:"Sketch &amp; test", sub:"Build it on paper, watch people try it, fix it", fmts:[
+      ["live","Live","Sketch to Ship","$99","founding","One Saturday morning in Dallas-Fort Worth, 9am to 1pm. Then $149. Students $49."],
+      ["home","At home","Sketch to Ship at home","","price at launch","The same moves with a print kit and short videos. Opens soon."],
+      ["online","Online","Online module","","opens soon","Part 2 of the online course, at your pace."] ] },
+    m3: { name:"Build with AI", sub:"Turn tested paper into a working first version", fmts:[
+      ["live","Live","Build cohort","$897","or 2 &times; $459","Saturday mornings, live online, after the first Sketch to Ship. Students $299."],
+      ["online","Online","Online module","","opens soon","Part 3 of the online course, at your pace."] ] },
+    m4: { name:"Launch", sub:"Get it to the right people", fmts:[
+      ["online","Online","Online module","","opens soon","Part 4 of the online course, at your pace."],
+      ["workshop","Workshop","Launch workshop","","being built","Built from a real launch. One email when it opens."] ] }
+  };
+  var PRICE = { "m2-live":99, "m3-live":897 };
+  var WHOLE = 397;                                     /* the whole path, online */
+  var ORDER = ["m2","m3","m4"];
+  var LEGACY = { "m2-live":"paper-day", "m2-home":"paper-day-home", "m3-live":"build-cohort" };  /* what /api/lead already knows */
+  var HASH = { "#reserve":"m2", "#seat":"m2", "#choose":"none", "#reserve-home":"paper-day-home", "#reserve-build":"m3", "#reserve-self":"path" };
+  var OPENERS = { m2:1, m3:1, m4:1, path:1, none:1, "paper-day":1, "paper-day-home":1, "build-cohort":1, "self-paced":1 };
   var COURSE_PATHS = { "/build.html":1, "/build":1, "/build/":1 };
   /* The exact words a visitor agrees to. They are saved with the number, so keep this and privacy.html#texts in step. */
   var SMS_TEXT = "Text me the address and a reminder before my session. Up to 3 texts, from Aneil. Msg and data rates may apply. Reply STOP to opt out.";
@@ -34,7 +50,7 @@
     var n=left(k), tot=SEATS[k].total;
     if(n===0) return "Full. The list gets first pick of the next room.";
     if(n<=3) return "Only "+n+" of "+tot+" seats left.";
-    return n+" of "+tot+" seats left."+(k==="paper-day" ? " The list gets first pick." : " Founding price.");
+    return n+" of "+tot+" seats left.";
   }
   function meter(k, mine){
     var s=SEATS[k], h="", m=Math.min(mine||0, left(k));
@@ -43,14 +59,22 @@
   }
 
   var CHECK='<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  function pick(path, name, price, small, sub, body){
-    return '<div class="rsv-pick" data-path="'+path+'">'+
+  function row(m){
+    var d=MODS[m], n=m.slice(1);
+    return '<div class="rsv-pick" data-path="'+m+'">'+
       '<button type="button" class="rsv-ph" role="checkbox" aria-checked="false">'+
         '<span class="rsv-chk" aria-hidden="true">'+CHECK+'</span>'+
-        '<span class="rsv-nm">'+name+'</span>'+
-        '<span class="rsv-pr"'+(path==="paper-day" ? ' id="rsv-paper-price"' : '')+'>'+price+'<small>'+small+'</small></span>'+
-        '<span class="rsv-sb">'+sub+'</span>'+
-      '</button><div class="rsv-pb">'+body+'</div></div>';
+        '<span class="rsv-nm">Part '+n+' &middot; '+d.name+'</span>'+
+        '<span class="rsv-pr" id="rsv-pr-'+m+'"></span>'+
+        '<span class="rsv-sb">'+d.sub+'</span>'+
+      '</button><div class="rsv-pb">'+
+        '<div class="rsv-fmts" role="group" aria-label="Format for Part '+n+'">'+
+          d.fmts.map(function(f){ return '<button type="button" data-fmt="'+f[0]+'" aria-pressed="false">'+f[1]+'</button>'; }).join("")+
+        '</div>'+
+        '<p class="rsv-pline" id="rsv-detail-'+m+'"></p>'+
+        '<div class="rsv-count" data-count="'+m+'" aria-live="polite"></div>'+
+        '<p class="rsv-pline rsv-need" id="rsv-need-'+m+'" style="display:none"></p>'+
+      '</div></div>';
   }
   var HTML =
     '<div class="rsv-scrim" id="rsv-scrim"></div>'+
@@ -59,27 +83,19 @@
       '<div class="rsv-dh"><p class="rsv-eyebrow">No payment today</p>'+
         '<button class="rsv-x" type="button" data-rsv-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>'+
       '<div class="rsv-db">'+
-        '<h2 class="rsv-title" id="rsv-title">Reserve your seat</h2>'+
-        '<p class="rsv-dlab" id="rsv-pick-lab">Pick one or more</p>'+
-        '<div class="rsv-picks" role="group" aria-labelledby="rsv-pick-lab">'+
-          pick("paper-day","Sketch to Ship","$99","founding","Steps 1 to 5 &middot; one four-hour session",
-            '<div class="rsv-count" data-count="paper-day" aria-live="polite"></div>'+
-            '<p class="rsv-pline"><span id="rsv-paper-where">In person, DFW area</span> &middot; <button type="button" class="rsv-linkbtn" id="rsv-mode-switch">Do it at home instead</button></p>')+
-          pick("build-cohort","Build cohort","$897","or 2 &times; $459","Steps 6 to 9 &middot; live online",
-            '<div class="rsv-count" data-count="build-cohort" aria-live="polite"></div>'+
-            '<p class="rsv-pline" id="rsv-build-when">Live online, Saturday mornings</p>'+
-            '<p class="rsv-pline" id="rsv-needs">Builds from your Sketch to Ship paper. <button type="button" class="rsv-linkbtn" id="rsv-addpaper">Add Sketch to Ship</button></p>')+
-          pick("self-paced","Self-paced","$397","opens soon","All ten steps &middot; at your pace",
-            '<p class="rsv-pline">No seat limit. One email when it opens.</p>')+
-        '</div>'+
+        '<h2 class="rsv-title" id="rsv-title">Choose your parts</h2>'+
+        '<div class="rsv-free"><b>Part 1 &middot; Vision is free.</b> Start with the kit: <a href="/build/one-source-of-truth">get it here</a>, or <a href="https://cal.com/aneil-razvi/setup-session" target="_blank" rel="noopener">book a 1:1 setup, $190</a>.</div>'+
+        '<p class="rsv-dlab" id="rsv-pick-lab">Then pick one or more. Mix live and online.</p>'+
+        '<div class="rsv-picks" role="group" aria-labelledby="rsv-pick-lab">'+ORDER.map(row).join("")+'</div>'+
+        '<p class="rsv-pline rsv-whole"><button type="button" class="rsv-linkbtn" id="rsv-whole">Want the whole path online? Pick all of it, '+money(WHOLE)+'</button></p>'+
         '<div class="rsv-stepper" id="rsv-seats"><b>How many people?</b>'+
           '<div class="rsv-ctl"><button type="button" data-rsv-step="-1" aria-label="One fewer person">&minus;</button><output id="rsv-count" aria-live="polite">1</output><button type="button" data-rsv-step="1" aria-label="One more person">+</button></div></div>'+
         '<p class="rsv-capnote" id="rsv-capnote" aria-live="polite" style="display:none"></p>'+
         '<div class="rsv-lines" id="rsv-lines"></div>'+
-        '<p class="rsv-small">When the date is set, you pay through a secure Stripe checkout.</p>'+
-        '<a class="rsv-alt" href="https://cal.com/aneil-razvi/intro" target="_blank" rel="noopener">Questions first? Grab 15 minutes &rarr;</a>'+
+        '<p class="rsv-small">Nothing is charged now. When a date is set or a part opens, you get first pick and a secure Stripe checkout.</p>'+
+        '<a class="rsv-alt" href="https://cal.com/aneil-razvi/intro" target="_blank" rel="noopener">Rather work 1:1, or have questions first? Grab 15 minutes &rarr;</a>'+
         '<div class="rsv-done"><p class="rsv-eyebrow">You\'re on the list</p><h3>Check your inbox</h3>'+
-          '<p>I\'ve sent what happens next. When the date and room are set, you\'ll get first pick and a secure checkout link.</p>'+
+          '<p>I\'ve sent what happens next. When a date is set or a part opens, you\'ll hear first, with a secure checkout link.</p>'+
           '<button class="rsv-btn" type="button" data-rsv-close>Back to the page</button></div>'+
       '</div>'+
       '<div class="rsv-df">'+
@@ -90,26 +106,26 @@
         '<label class="rsv-consent" id="rsv-consent"><input type="checkbox" id="rsv-sms"><span>'+SMS_TEXT+' <a href="/privacy.html#texts" target="_blank" rel="noopener">Privacy</a></span></label>'+
         '<div class="rsv-row"><label class="rsv-sr" for="rsv-email">Email</label>'+
         '<input class="rsv-input" type="email" id="rsv-email" placeholder="you@email.com" autocomplete="email">'+
-        '<button class="rsv-btn" id="rsv-submit" type="button">Hold my seat</button></div>'+
+        '<button class="rsv-btn" id="rsv-submit" type="button">Tell me when it opens</button></div>'+
         '<p class="rsv-msg" id="rsv-msg" role="status" aria-live="polite"></p></div>'+
     '</aside>';
 
   var dr, scrim, lastFocus=null, homeMode=false;
-  var state={ picks:{"paper-day":true,"build-cohort":false,"self-paced":false}, mode:"in-person", seats:1, shown:{} };
+  var state={ picks:{m2:false,m3:false,m4:false}, fmt:{m2:"live",m3:"live",m4:"online"}, seats:1, shown:{} };
   function $(id){ return document.getElementById(id); }
-  function keyOf(p){ return p==="paper-day" && state.mode==="at-home" ? "paper-day-home" : p; }
-  function picked(){ return ORDER.filter(function(p){ return state.picks[p]; }); }
+  function keyOf(m){ return m+"-"+state.fmt[m]; }
+  function fmtOf(m){ var k=state.fmt[m]; return MODS[m].fmts.filter(function(f){ return f[0]===k; })[0]; }
+  function picked(){ return ORDER.filter(function(m){ return state.picks[m]; }); }
   function counted(){ return picked().map(keyOf).filter(function(k){ return !!SEATS[k]; }); }
+  function wholeOnline(){ return ORDER.every(function(m){ return state.picks[m] && state.fmt[m]==="online"; }); }
   function maxSeats(){ var c=counted(); if(!c.length) return 1; return Math.max(1, Math.min.apply(null, c.map(function(k){ return Math.min(CAP[k], left(k) || 1); }))); }
-  function whenText(k, soon){ var s=SEATS[k]; return s && s.date ? fmt(s.date)+(untilText(s.date) ? ", "+untilText(s.date) : "") : soon; }
 
-  /* "12 of 12 seats left → 11 after yours". The second number counts down as people are added. */
-  function renderCount(p){
-    var box=dr.querySelector('[data-count="'+p+'"]'); if(!box) return;
-    var k=keyOf(p);
-    if(!SEATS[k]){ box.style.display="none"; return; }
+  /* Seat counters show only for a live format with a date. "12 of 12 seats left, date TBD" reads as empty. */
+  function renderCount(m){
+    var box=dr.querySelector('[data-count="'+m+'"]'), k=keyOf(m), s=SEATS[k];
+    if(!s || !s.date || !state.picks[m]){ box.style.display="none"; box.innerHTML=""; return; }
     box.style.display="";
-    var s=SEATS[k], n=left(k), mine=state.picks[p] ? Math.min(state.seats, n) : 0, after=n-mine, prev=state.shown[k];
+    var n=left(k), mine=Math.min(state.seats, n), after=n-mine, prev=state.shown[k];
     box.className="rsv-count"+(n>0 && n<=3 ? " low" : "");
     box.innerHTML='<span class="rsv-meter" aria-hidden="true">'+meter(k, mine)+'</span>'+
       (n===0 ? '<span class="rsv-ct">Full. You\'ll get first pick of the next room.</span>'
@@ -119,16 +135,20 @@
   }
 
   function render(){
-    var sel=picked(), home=state.mode==="at-home";
-    [].forEach.call(dr.querySelectorAll(".rsv-pick"),function(c){
-      var p=c.getAttribute("data-path"), on=!!state.picks[p];
+    ORDER.forEach(function(m){
+      var c=dr.querySelector('.rsv-pick[data-path="'+m+'"]'), on=!!state.picks[m], f=fmtOf(m), k=keyOf(m), s=SEATS[k];
       c.classList.toggle("on",on); c.querySelector(".rsv-ph").setAttribute("aria-checked",on?"true":"false");
+      [].forEach.call(c.querySelectorAll("[data-fmt]"),function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-fmt")===state.fmt[m] ? "true" : "false"); });
+      $("rsv-pr-"+m).innerHTML = (f[3] || f[2])+"<small>"+(f[3] ? f[4] : f[4])+"</small>";
+      var when = s ? (s.date ? fmt(s.date)+(untilText(s.date) ? ", "+untilText(s.date) : "") : "Date TBD.") : "";
+      $("rsv-detail-"+m).innerHTML = (f[3] ? "<b>"+f[2]+".</b> " : "")+f[5]+(s ? " "+when : "");
     });
-    $("rsv-paper-price").innerHTML = home ? "Price<small>at launch</small>" : "$99<small>founding</small>";
-    $("rsv-paper-where").textContent = home ? "At home, with a print kit. Opens soon" : "In person, DFW area. "+whenText("paper-day","Date TBD");
-    $("rsv-mode-switch").textContent = home ? "Do it in person instead" : "Do it at home instead";
-    $("rsv-build-when").textContent = "Live online, Saturday mornings. "+whenText("build-cohort","Starts after the first Sketch to Ship");
-    $("rsv-needs").style.display = (state.picks["build-cohort"] && !state.picks["paper-day"]) ? "" : "none";
+    /* Entry checks, not required courses: each part asks for what the part before hands you. */
+    var need3=$("rsv-need-m3"), need4=$("rsv-need-m4");
+    need3.style.display = (state.picks.m3 && !state.picks.m2) ? "" : "none";
+    need3.innerHTML = 'Builds from a paper prototype people have tested. Bring yours, or <button type="button" class="rsv-linkbtn" data-add="m2">add Part 2</button>.';
+    need4.style.display = (state.picks.m4 && !state.picks.m3) ? "" : "none";
+    need4.innerHTML = 'Launch starts from something live, even a small first version. Bring yours, or <button type="button" class="rsv-linkbtn" data-add="m3">add Part 3</button>.';
 
     var anySeat=counted().length>0, mx=maxSeats();
     if(!anySeat) state.seats=1;
@@ -137,25 +157,29 @@
     $("rsv-count").textContent=state.seats;
     dr.querySelector('[data-rsv-step="-1"]').disabled = state.seats<=1;
     dr.querySelector('[data-rsv-step="1"]').disabled = state.seats>=mx;
-    /* At the most one booking can hold, point bigger groups to a 15-minute call instead of a dead + button. */
     var atCap = anySeat && mx>1 && state.seats>=mx, note=$("rsv-capnote");
     var lim = counted().filter(function(k){ return Math.min(CAP[k], left(k) || 1)===mx; })[0];
     note.style.display = atCap ? "" : "none";
-    note.innerHTML = atCap ? 'Bringing more than '+mx+'? <a href="https://cal.com/aneil-razvi/intro" target="_blank" rel="noopener">Let\'s set up '+(lim==="paper-day" ? "a private room" : "a private cohort")+' &rarr;</a>' : "";
+    note.innerHTML = atCap ? 'Bringing more than '+mx+'? <a href="https://cal.com/aneil-razvi/intro" target="_blank" rel="noopener">Let\'s set up '+(lim==="m2-live" ? "a private room" : "a private cohort")+' &rarr;</a>' : "";
     ORDER.forEach(renderCount);
+    $("rsv-whole").parentNode.style.display = wholeOnline() ? "none" : "";
 
     var ppl=state.seats, rows=[];
-    sel.forEach(function(p){
-      var k=keyOf(p), price=PRICES[k];
-      rows.push(price ? [NAMES[k]+(ppl>1 ? " × "+ppl : ""), money(price*ppl)] : [NAMES[k], "Price at launch"]);
-    });
-    if(state.picks["paper-day"] && !home && (state.picks["build-cohort"] || state.picks["self-paced"])){
-      rows.push(["Sketch to Ship counts toward "+(state.picks["build-cohort"] ? "the Build cohort" : "Self-paced"), "&minus;"+money(PRICES["paper-day"]*ppl), "credit"]);
+    if(wholeOnline()){
+      rows.push(["The whole path, online (Parts 1 to 4)", money(WHOLE)+'<small style="display:block;font-weight:500">opens soon</small>']);
+    } else {
+      picked().forEach(function(m){
+        var f=fmtOf(m), p=PRICE[keyOf(m)];
+        rows.push(["Part "+m.slice(1)+", "+f[2]+(p && ppl>1 ? " &times; "+ppl : ""), p ? money(p*ppl) : (f[4].charAt(0).toUpperCase()+f[4].slice(1))]);
+      });
+      if(state.picks.m2 && state.picks.m3 && state.fmt.m2==="live" && state.fmt.m3==="live"){
+        rows.push(["Sketch to Ship counts toward the Build cohort", "&minus;"+money(PRICE["m2-live"]*ppl), "credit"]);
+      }
     }
     $("rsv-lines").innerHTML = rows.map(function(r){ return '<div class="rsv-ln'+(r[2]?" "+r[2]:"")+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'; }).join("") +
-      '<div class="rsv-ln total"><span>Due today</span><span>$0</span></div>';
+      (rows.length ? '<div class="rsv-ln total"><span>Due today</span><span>$0</span></div>' : '');
     $("rsv-submit").textContent = anySeat ? (ppl>1 ? "Hold my seats" : "Hold my seat") : "Tell me when it opens";
-    /* Texts are only for a reserved session, so the number and the box hide for the opens-soon lists. */
+    /* Texts are only for a live session, so the number and the box hide otherwise. */
     $("rsv-phone").style.display = anySeat ? "" : "none";
     $("rsv-consent").style.display = anySeat ? "" : "none";
   }
@@ -163,19 +187,24 @@
   function flash(t,cls){ var m=$("rsv-msg"); m.textContent=t; m.className="rsv-msg "+(cls||"ok"); }
   function focusables(){ return [].slice.call(dr.querySelectorAll('button,a[href],input')).filter(function(e){ return e.offsetParent!==null && !e.disabled; }); }
 
-  function openDrawer(pathKey){
+  function apply(key){
+    state.picks={m2:false,m3:false,m4:false};
+    state.fmt={m2: homeMode ? "home" : "live", m3:"live", m4:"online"};
+    if(key==="m2"||key==="paper-day"){ state.picks.m2=true; }
+    else if(key==="paper-day-home"){ state.picks.m2=true; state.fmt.m2="home"; }
+    else if(key==="m3"||key==="build-cohort"){ state.picks.m3=true; }
+    else if(key==="m4"){ state.picks.m4=true; }
+    else if(key==="path"||key==="self-paced"){ ORDER.forEach(function(m){ state.picks[m]=true; state.fmt[m]="online"; }); }
+  }
+  function openDrawer(key){
     if(!dr) init();
     lastFocus=document.activeElement;
-    if(pathKey){
-      state.picks={"paper-day":false,"build-cohort":false,"self-paced":false};
-      if(pathKey==="paper-day-home"){ state.picks["paper-day"]=true; state.mode="at-home"; }
-      else { state.picks[pathKey]=true; if(pathKey==="paper-day") state.mode = homeMode ? "at-home" : "in-person"; }
-    }
+    if(key) apply(key);
     state.shown={};
     dr.classList.remove("sent"); $("rsv-msg").textContent=""; render();
     dr.classList.add("on"); scrim.classList.add("on"); dr.setAttribute("aria-hidden","false");
     document.documentElement.classList.add("rsv-locked");
-    setTimeout(function(){ var f=dr.querySelector('.rsv-pick.on .rsv-ph'); if(f) f.focus(); },60);
+    setTimeout(function(){ var f=dr.querySelector('.rsv-pick.on .rsv-ph') || dr.querySelector('.rsv-ph'); if(f) f.focus(); },60);
   }
   function closeDrawer(){
     if(!dr) return;
@@ -187,7 +216,7 @@
   /* which button or link wants the panel */
   function targetOf(el){
     var o=el.closest("[data-open]");
-    if(o){ var k=o.getAttribute("data-open"); if(k==="paper-day"||k==="paper-day-home"||k==="build-cohort"||k==="self-paced") return k; }
+    if(o){ var k=o.getAttribute("data-open"); if(OPENERS[k]) return k; }
     var a=el.closest("a[href]"); if(!a) return null;
     var u; try{ u=new URL(a.getAttribute("href"), location.href); }catch(e){ return null; }
     if(u.origin!==location.origin || !HASH[u.hash]) return null;
@@ -200,6 +229,7 @@
   var FAIL="That did not save. Try again, or email hi@aneilrazvi.com.";
   function submit(){
     var btn=$("rsv-submit"), v=($("rsv-email").value||"").trim();
+    if(!picked().length){ flash("Pick at least one part.","err"); return; }
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){ flash("That email does not look right.","err"); $("rsv-email").focus(); return; }
     var nm=($("rsv-name").value||"").trim().slice(0,60), ph=($("rsv-phone").value||"").trim(), ok=$("rsv-sms").checked, tel=null;
     var askTel = $("rsv-phone").style.display!=="none";
@@ -210,10 +240,15 @@
       if(!ok){ flash("Tick the box so I can text you, or leave the number blank.","err"); $("rsv-sms").focus(); return; }
       tel="+1"+dg;
     } else if(askTel && ok){ flash("Add your mobile number, or untick the text box.","err"); $("rsv-phone").focus(); return; }
-    var interest=picked().map(keyOf);
+    /* Part and format (m2-live, m3-online...) so the list shows which parts and formats people want,
+       plus the older names /api/lead already writes emails for. */
+    var interest=picked().map(keyOf), extra=[];
+    interest.forEach(function(k){ if(LEGACY[k]) extra.push(LEGACY[k]); });
+    if(wholeOnline()) extra.push("self-paced");
+    interest=interest.concat(extra);
     var payload={ source:"build", landing_path:location.pathname, referrer:document.referrer||null, session_id:sid(),
       utm_source:qs.get("utm_source"), utm_medium:qs.get("utm_medium"), utm_campaign:qs.get("utm_campaign"), utm_content:qs.get("utm_content"),
-      email:v, gated:true, recommended_package:interest.join(","), answers:{ page:"course-v2", interest:interest, seats:state.seats } };
+      email:v, gated:true, recommended_package:interest.join(","), answers:{ page:"course-v3", interest:interest, seats:state.seats } };
     if(nm) payload.name=nm;
     if(tel){ payload.phone=tel; payload.sms_consent=true; payload.sms_consent_text=SMS_TEXT; }
     var label=btn.textContent; btn.disabled=true; btn.textContent="Sending...";
@@ -229,12 +264,15 @@
     while(wrap.firstChild) document.body.appendChild(wrap.firstChild);
     dr=$("rsv-drawer"); scrim=$("rsv-scrim");
     [].forEach.call(dr.querySelectorAll(".rsv-ph"),function(b){ b.addEventListener("click",function(){
-      var p=b.parentNode.getAttribute("data-path");
-      if(state.picks[p] && picked().length===1){ flash("Pick at least one.","err"); return; }
-      state.picks[p]=!state.picks[p]; $("rsv-msg").textContent=""; render();
+      var m=b.parentNode.getAttribute("data-path"); state.picks[m]=!state.picks[m]; $("rsv-msg").textContent=""; render();
     }); });
-    $("rsv-mode-switch").addEventListener("click",function(){ state.mode = state.mode==="at-home" ? "in-person" : "at-home"; render(); });
-    $("rsv-addpaper").addEventListener("click",function(){ state.picks["paper-day"]=true; render(); dr.querySelector('[data-path="paper-day"] .rsv-ph').focus(); });
+    dr.addEventListener("click",function(e){
+      var f=e.target.closest("[data-fmt]");
+      if(f){ var m=f.closest(".rsv-pick").getAttribute("data-path"); state.fmt[m]=f.getAttribute("data-fmt"); state.picks[m]=true; render(); return; }
+      var a=e.target.closest("[data-add]");
+      if(a){ var k=a.getAttribute("data-add"); state.picks[k]=true; render(); var h=dr.querySelector('[data-path="'+k+'"] .rsv-ph'); if(h) h.focus(); }
+    });
+    $("rsv-whole").addEventListener("click",function(){ apply("path"); render(); });
     [].forEach.call(dr.querySelectorAll("[data-rsv-step]"),function(b){ b.addEventListener("click",function(){ state.seats+=+b.getAttribute("data-rsv-step"); render(); }); });
     [].forEach.call(document.querySelectorAll("[data-rsv-close]"),function(b){ b.addEventListener("click",closeDrawer); });
     scrim.addEventListener("click",closeDrawer);

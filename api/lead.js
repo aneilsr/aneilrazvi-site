@@ -569,6 +569,7 @@ export default async function handler(req, res) {
     const wantsPaper = bInt.includes("paper-day");
     const wantsHome = bInt.includes("paper-day-home");
     const wantsBuild = bInt.includes("build-cohort");
+    const wantsOnline = !wantsSelf && ["m2-online","m3-online","m4-online","m4-workshop"].some(k => bInt.includes(k));
     const bP = "margin:10px 0 0;font:400 15px/1.65 Helvetica,Arial,sans-serif;color:#3B4651";
     const bLab = "font:500 11px/1 'JetBrains Mono',Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#00838F;margin:16px 0 6px";
     const bH2 = "margin:0 0 4px;font:400 19px/1.3 'DM Serif Display',Georgia,'Times New Roman',serif;color:#0F1923";
@@ -648,12 +649,12 @@ export default async function handler(req, res) {
     const bCohort = wantsCohort ? `
   <tr><td style="padding:14px 34px 4px">
     <div style="${bH2}">Your founding seat</div>
-    <p style="${bP}">The founding cohort is now the Build cohort: steps 6 to 9, live on video on Saturday mornings, right after the first Sketch to Ship. Same founding price, $897 or two payments of $459, with a full refund until session 2. It starts with Sketch to Ship, where your idea goes on paper and gets tested, and what you pay for Sketch to Ship counts toward the cohort. You will get the dates first. Any question before then, just reply to this email.</p>
+    <p style="${bP}">The founding cohort is now the Build cohort: Part 3 of the path, Build with AI, live on video on Saturday mornings, right after the first Sketch to Ship. Same founding price, $897 or two payments of $459, with a full refund until session 2. It starts with Sketch to Ship, where your idea goes on paper and gets tested, and what you pay for Sketch to Ship counts toward the cohort. You will get the dates first. Any question before then, just reply to this email.</p>
   </td></tr>` : "";
     const bSelf = wantsSelf ? `
   <tr><td style="padding:14px 34px 4px">
     <div style="${bH2}">The self-paced course</div>
-    <p style="${bP}">It opens soon: all ten steps, with every kit and template. You will get one email from me when it does, and nothing else in between.</p>
+    <p style="${bP}">It opens soon: all four parts, with every kit and template. You will get one email from me when it does, and nothing else in between.</p>
   </td></tr>` : "";
     const bRoom = wantsRoom ? `
   <tr><td style="padding:14px 34px 4px">
@@ -665,6 +666,11 @@ export default async function handler(req, res) {
     <div style="${bH2}">Sketch to Ship, in person</div>
     <p style="${bP}">One hands-on Saturday morning in the Dallas-Fort Worth area. The date and the room are being set now, and you will hear before anyone else, with the address. The first two rooms are $99, and that counts in full toward the Build cohort or the self-paced course if you keep going. Any question before then, just reply to this email.</p>
   </td></tr>` : "";
+    const bOnline = wantsOnline ? `
+  <tr><td style="padding:14px 34px 4px">
+    <div style="${bH2}">The parts you picked, online</div>
+    <p style="${bP}">The online modules and the launch workshop open soon. You will get one email from me when the parts you picked open, and nothing else in between.</p>
+  </td></tr>` : "";
     const bHome = wantsHome ? `
   <tr><td style="padding:14px 34px 4px">
     <div style="${bH2}">Sketch to Ship at home</div>
@@ -673,9 +679,9 @@ export default async function handler(req, res) {
     const bBuild = wantsBuild ? `
   <tr><td style="padding:14px 34px 4px">
     <div style="${bH2}">The Build cohort</div>
-    <p style="${bP}">Steps 6 to 9, live on video on Saturday mornings, right after the first Sketch to Ship. $897 founding price, or two payments of $459, with a full refund until session 2. You will get the dates first.</p>
+    <p style="${bP}">Part 3 of the path, Build with AI, live on video on Saturday mornings, right after the first Sketch to Ship. $897 founding price, or two payments of $459, with a full refund until session 2. You will get the dates first.</p>
   </td></tr>` : "";
-    const bTitle = (bScope && !wantsCohort && !wantsSelf && !wantsRoom && !wantsPaper && !wantsHome && !wantsBuild) ? "Your paper scope" : "You are on the list";
+    const bTitle = (bScope && !wantsCohort && !wantsSelf && !wantsRoom && !wantsPaper && !wantsHome && !wantsBuild && !wantsOnline) ? "Your paper scope" : "You are on the list";
 
     const toVisitorBuild = `
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap">
@@ -687,7 +693,7 @@ export default async function handler(req, res) {
     <h1 style="margin:12px 0 6px;font:400 27px/1.25 'DM Serif Display',Georgia,'Times New Roman',serif;color:#0F1923">${bTitle}</h1>
     <p style="${bP}">Thanks for your interest in the course. Here is what happens next.</p>
   </td></tr>
-  ${bScopeHtml}${bPaper}${bHome}${bBuild}${bCohort}${bSelf}${bRoom}${bIdeaMap}
+  ${bScopeHtml}${bPaper}${bHome}${bBuild}${bOnline}${bCohort}${bSelf}${bRoom}${bIdeaMap}
   <tr><td style="padding:18px 34px 6px">
     <p style="${bP}">If you would rather talk it through first, 15 minutes is at
       <a href="https://cal.com/aneil-razvi" style="color:#00838F">cal.com/aneil-razvi</a>. Replying to this email works too.</p>
@@ -729,7 +735,7 @@ export default async function handler(req, res) {
 
   <tr><td style="padding:20px 30px 0">
     <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;font:400 14px/1.5 Helvetica,Arial,sans-serif">
-      <tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%">Interested in</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923;font-weight:700">${bInt.length ? escH(bInt.map(k => ({ "scope": "Scoped an idea", "founding-cohort": "Founding cohort", "paper-day": "Sketch to Ship (in person)", "paper-day-home": "Sketch to Ship at home", "build-cohort": "Build cohort", "self-paced": "Self-paced", "in-person": "In-person workshop" })[k] || k).join(", ")) : "not stated"}</td></tr>
+      <tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%">Interested in</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923;font-weight:700">${bInt.length ? escH(bInt.map(k => ({ "scope": "Scoped an idea", "founding-cohort": "Founding cohort", "paper-day": "Sketch to Ship (in person)", "paper-day-home": "Sketch to Ship at home", "build-cohort": "Build cohort", "self-paced": "Self-paced (whole path online)", "in-person": "In-person workshop", "m2-live": "Part 2 live (Sketch to Ship)", "m2-home": "Part 2 at home", "m2-online": "Part 2 online", "m3-live": "Part 3 live (Build cohort)", "m3-online": "Part 3 online", "m4-online": "Part 4 online", "m4-workshop": "Part 4 launch workshop" })[k] || k).join(", ")) : "not stated"}</td></tr>
       ${bScope ? `<tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%">Their idea</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923">${escH(bScope.idea || "")}</td></tr>
       <tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%">Done when someone can</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923">${escH(bScope.done || "not written")}</td></tr>
       <tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%">Who it's for</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923">${escH(aWho[bScope.who] || bScope.who || "not picked")}</td></tr>
@@ -790,7 +796,7 @@ export default async function handler(req, res) {
     ${kNext}
   </td></tr>
   <tr><td style="padding:18px 34px 6px">
-    <p style="${bP}">This is Part 1 of a four-part path: Vision, Sketch &amp; test, Build with AI, and Launch. <a href="https://aneilrazvi.com/build/path" style="color:#00838F">See the path</a>. Questions? Just reply to this email.</p>
+    <p style="${bP}">This is Part 1 of a four-part path: Vision, Sketch &amp; test, Build with AI, and Launch. <a href="https://aneilrazvi.com/build.html" style="color:#00838F">See the path</a>. Questions? Just reply to this email.</p>
   </td></tr>
   <tr><td style="padding:16px 34px 30px">
     ${SIG_HTML}
@@ -809,7 +815,7 @@ export default async function handler(req, res) {
       kVip ? "VIP next step: Level Two Setup Session, $47 (regular $190), ten spots through 31 January: https://cal.com/aneil-razvi/level-two-vip"
            : "Want help setting it up? 1:1 AI Setup Session, 45 minutes, $190: https://cal.com/aneil-razvi/setup-session",
       "",
-      "The whole path: https://aneilrazvi.com/build/path",
+      "The whole path: https://aneilrazvi.com/build.html",
       "",
       ...SIG_TEXT
     ].join("\n");
