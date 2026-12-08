@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://aneilrazvi.com"
-SERIES = {"issue": "Building in the Open", "sidenote": "Sidenotes", "podcast": "Podcast", "talk": "Talks", "conversation": "Conversations"}
+SERIES = {"issue": "Building in the Open", "sidenote": "Sidenotes", "thoughts": "Thoughts", "learnings": "Learnings", "podcast": "Podcast", "talk": "Talks", "conversation": "Conversations"}
 TODAY = datetime.datetime.now(ZoneInfo("America/Chicago")).date()
 
 

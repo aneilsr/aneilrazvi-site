@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-08 · Newsletter: Thoughts no. 01 scheduled for 5 Jan, and a Thoughts cover style
+
+Aneil approved "How to Prove Design Is Working" on 8 Dec (draft in the Résumé project, NEWSLETTER-STATUS-2026-12-08) as the first edition of the new Thoughts section.
+- assets/newsletter/thoughts-01-prove-design.jpg (1200x675): the series template with a new fixed ground for Thoughts, #F6F2EA (warm paper), so it reads apart from the cool Sidenote ground. Graphic: four gauges labelled with the four measures. SVG source in assets/newsletter/_to_delete/svg/.
+- _source/linkedin-import/schedule.json (local, _source is not tracked): Thoughts no. 01, 2027-01-05, kind "thoughts".
+- scripts/blog_sync.py: "thoughts" and "learnings" series labels, so the new sections no longer fall back to "Writing".
+- blog.html: Thoughts no. 01 added to Coming up. sitemap.xml: blog.html lastmod 2026-12-08.
+- The post page itself is built from the LinkedIn import after it publishes on 5 Jan (RUNBOOK, New blog post).
+
 ## 2026-12-08 · Maturity read: book a call without giving an email first
 
 PostHog showed a visitor finish the assessment on 8 Dec (blocker: "We cannot prove design is working"), skip the email, and read the portfolio for seven minutes. The only booking button sat behind the email step, so they never saw it.
