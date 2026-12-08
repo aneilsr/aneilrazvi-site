@@ -239,7 +239,11 @@ footer a{font-size:.88rem;color:var(--teal-dark);font-weight:600;text-decoration
   box-shadow:0 2px 12px var(--teal-glow);transition:all var(--transition);white-space:nowrap;}
 .dock a.b:hover{background:var(--white);color:var(--dark);}
 .dock a.b:focus-visible{outline:3px solid var(--teal-glow);outline-offset:3px;}
-body.hasdock{padding-bottom:11rem;}
+.dockalt{font-size:.82rem;color:rgba(255,255,255,.78);margin-top:.45rem;line-height:1.45;}
+.dockalt a{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:3px;}
+.dockalt a:hover{color:var(--white);}
+.dockalt a:focus-visible{outline:3px solid var(--teal-glow);outline-offset:2px;border-radius:3px;}
+body.hasdock{padding-bottom:12.5rem;}
 @media(max-width:640px){
   .dockin{padding:.8rem 1.15rem 1rem;}
   .dock[data-state="done"] .dockmsg{display:none;}
@@ -907,6 +911,12 @@ function show(){
 
   var dock=$("#dock"); dock.hidden=false; dock.dataset.state="locked";
 
+  // Booking without the email step. The call notes carry the result, so the
+  // conversation starts from the answers, not from zero.
+  var bp=payload();
+  var BOOK_URL=BOOKING+"?notes="+encodeURIComponent("From the design maturity read: "+bp.quadrant+(bp.blocker?". Hardest part right now: "+bp.blocker:"")+".");
+  var bl=$("#booklocked"); if(bl) bl.href=BOOK_URL;
+
   $("#dockmin").addEventListener("click",function(e){
     e.stopPropagation(); dock.classList.toggle("min");
     this.textContent = dock.classList.contains("min") ? "Show" : "Hide";
@@ -929,7 +939,7 @@ function show(){
     $("#dockbody").innerHTML =
       '<div class="dockdone">'+
         '<div class="ok"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>Report on its way to '+em.replace(/</g,"&lt;")+'</div>'+
-        '<a class="b small" id="bookbtn" href="'+BOOKING+'" target="_blank" rel="noopener">Book a time to talk it through</a>'+
+        '<a class="b small" id="bookbtn" href="'+BOOK_URL+'" target="_blank" rel="noopener">Book a time to talk it through</a>'+
       '</div>'+
       '<div class="dockmsg">Thirty minutes, free, whether or not you hire anyone. Your answers come with you, so we start from where you actually are.</div>';
     $("#docklbl").innerHTML = '<span class="dot"></span>Full read unlocked below';
@@ -978,6 +988,7 @@ function show(){
         <button class="btn" id="unlock" type="button">Unlock full report</button>
       </div>
       <div class="dockmsg" id="dockmsg">I send the written read straight away. Reply to it and I will send the tear sheet for your band as well. No list, no sequence, nobody else sees your answers.</div>
+      <div class="dockalt">Rather talk it through? <a id="booklocked" href="https://cal.com/aneil-razvi/maturity-read" target="_blank" rel="noopener">Book a free 30-minute call</a> and bring this page. Whether or not you hire anyone.</div>
     </div>
   </div>
 </div>

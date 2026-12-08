@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-08 · Maturity read: book a call without giving an email first
+
+PostHog showed a visitor finish the assessment on 8 Dec (blocker: "We cannot prove design is working"), skip the email, and read the portfolio for seven minutes. The only booking button sat behind the email step, so they never saw it.
+- maturity.html: a "Book a free 30-minute call" line under the email ask in the results dock, visible before any email is given.
+- Both booking links (before and after the email) now prefill the Cal.com notes with the result and the stated blocker, so the call starts from the answers.
+- body.hasdock padding raised from 11rem to 12.5rem so the taller dock does not cover the last block.
+- readiness.html is unchanged on purpose: it reads one person's own job, so a sales call is the wrong next step there.
+- sitemap.xml: maturity.html lastmod 2026-12-08.
+
 ## 2026-12-08 · Blog: "The AI Was the Easy Part", the UT Dallas talk written out
 
 Aneil gave the first hour of the last class in Dr. Rajiv Shah's IT and AI Strategy course at UT Dallas on 7 Dec and approved the written version on 8 Dec.
