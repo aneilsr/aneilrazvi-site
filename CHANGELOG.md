@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-08 · Blog: "The AI Was the Easy Part", the UT Dallas talk written out
+
+Aneil gave the first hour of the last class in Dr. Rajiv Shah's IT and AI Strategy course at UT Dallas on 7 Dec and approved the written version on 8 Dec.
+- New blog/the-ai-was-the-easy-part.html in the standard post layout (hero, listen box, body, topics, author, rail, read more). About 1,370 words: the three places trust lives (inside, outside, the offering), too little and too much trust for each, core value first with à la carte around it, the Intercom $0.99 proof point, three things to remember, and moments from the room with no names. BlogPosting JSON-LD with the talk as an Event in "about"; share image assets/og/og-the-ai-was-the-easy-part.jpg (1200x630).
+- Images in assets/talks/utd-2026/: 8 slides rendered from the deck PDF (1600x900) and 4 stage photos Aneil chose (no student faces or printed names). Figure styles added inline on the page.
+- blog.html: the talk is first in "Talks and conversations" (card assets/talks/utd-the-ai-was-the-easy-part.jpg, 800x450); the Ramblings ep. 177 card leaves the strip (it is still a blog post).
+- speaking.html: a 7 Dec 2026 timeline item linking the talk.
+- sitemap.xml (new URL; blog.html and speaking.html lastmod 2026-12-08) and llms.txt (talk added to the writing list).
+
 ## 2026-12-07 · Course area: one path in four parts, and a Choose your parts panel
 
 Aneil approved the restructure from the Course Area Map (Résumé project, COURSE-STRUCTURE-2026-12-07): the four-part path is the only top level, every part gets a page, and the online course will drop into the same four parts.

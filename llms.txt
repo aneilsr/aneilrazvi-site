@@ -75,6 +75,7 @@ A weekly LinkedIn newsletter about designing and building a real product with AI
 - Issue no. 12, "The First Feature I Didn't Think Of" (2026-11-17): The first feature request that came from a real user, not from me. Two people, in separate conversations, asked for the same thing. https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html
 - Issue no. 13, "How to See the Wires in a Demo" (2026-11-24): A demo shows you exactly what works and nothing else. How to tell a real thing from a good performance, even if you are not technical. https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html
 - Sidenote no. 05, "The One-Click Accessibility Fix I'll Never Use" (2026-12-01): There is a product that promises to make any website accessible with one line of code. I build products for disabled people, and I will not use one. https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html
+- Talk, "The AI Was the Easy Part" (2026-12-08): The guest lecture I gave on 7 December 2026 in Dr. Rajiv Shah's IT and AI Strategy course at UT Dallas, written out with the slides. Trust has to live in three places (inside with your people, outside with your customers, and in the offering), each fails with too little trust or too much, and people don't trust AI, they trust a promise kept. https://aneilrazvi.com/blog/the-ai-was-the-easy-part.html
 
 ## Book Aneil Razvi to speak
 
