@@ -2,6 +2,30 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## Accessibility You're Not Allowed to Skip
+
+Issue no. 14 · 2026-12-08 · https://aneilrazvi.com/blog/accessibility-youre-not-allowed-to-skip.html
+
+Everyone agrees accessibility matters. Then it is the first thing cut when the deadline gets close. Not out of malice, out of gravity. It sits on a list of good intentions, and good intentions are exactly what a deadline eats first. If accessibility is a thing you are supposed to remember to do, you will eventually forget, under pressure, on the worst possible day.
+
+So I stopped relying on remembering. I made the inaccessible version impossible to ship.
+
+Here is what that means in practice, in plain terms. One of the most basic accessibility rules is contrast: text has to stand out enough from its background for a real person to actually read it. Pale gray on white fails. It is the single easiest thing to get wrong, because faint text looks elegant in a design and is miserable to read.
+
+The old way to handle that is a good intention: "remember to check the contrast." The way I do it now is a rule the build enforces for me. Before my app can be packaged up at all, an automatic check looks at every text-and-background combination in it. If even one of them is too faint to read comfortably, the whole build stops. Not a warning I can scroll past. A locked door. I literally cannot ship the version with unreadable text, because the process will not produce it.
+
+That flip, from intention to gate, is the whole idea, and it is the thing serious teams do that hobby projects usually do not. You do not make the good outcome something people have to choose under pressure. You make the bad outcome something the system will not let out the door. Discipline is fragile, because it depends on a tired human making the right call every single time. A gate is not fragile. It does not get tired. It does not have a bad day. It just says no.
+
+You can do this with more than contrast. Anything you truly care about, you can turn from a hope into a rule the build checks. The point is not the specific rule. The point is where you put the enforcement. If it lives in a person's memory, it will fail eventually. If it lives in the process, it holds even on the day everything is on fire.
+
+The best way to make sure something important survives your worst week is to make it something you are not allowed to skip.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+Curious how mature your practice really is? → aneilrazvi.com/maturity.html
+
+---
+
 ## The One-Click Accessibility Fix I'll Never Use
 
 Sidenote no. 05 · 2026-12-01 · https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html

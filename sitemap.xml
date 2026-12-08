@@ -18,6 +18,7 @@
   <url><loc>https://aneilrazvi.com/fractional-head-of-design.html</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
   <url><loc>https://aneilrazvi.com/speaking.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
   <url><loc>https://aneilrazvi.com/blog.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/accessibility-youre-not-allowed-to-skip.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aneilrazvi.com/blog/the-ai-was-the-easy-part.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aneilrazvi.com/contact.html</loc><lastmod>2026-10-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://aneilrazvi.com/spotio-case-study.html</loc><lastmod>2026-11-02</lastmod><priority>0.7</priority></url>
@@ -29,26 +30,26 @@
   <url><loc>https://aneilrazvi.com/capital-one.html</loc><lastmod>2026-11-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://aneilrazvi.com/tpn.html</loc><lastmod>2026-11-02</lastmod><priority>0.7</priority></url>
   <url><loc>https://aneilrazvi.com/phzme.html</loc><lastmod>2026-11-02</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-feature-the-internets-plumbing-wouldnt-allow.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/build-something-while-you-dont-need-it.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/follow-it-past-the-handoff.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/why-a-small-change-is-never-small.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-screenshot-that-un-launched-my-app.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/i-made-it-safer-by-collecting-less.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/when-your-ai-says-its-done.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/priced-like-a-toy-built-like-a-tool.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-ad-free-promise-i-almost-made.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/why-i-test-the-same-thing-five-times.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-beta.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/your-design-system-is-becoming-a-rules-engine.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/what-id-tell-a-designer-who-wants-to-build.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-gate.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/building-solo-with-ai.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-wall.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aneilrazvi.com/blog/the-foundation.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/how-to-see-the-wires-in-a-demo.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-first-feature-i-didnt-think-of.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-feature-the-internets-plumbing-wouldnt-allow.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/build-something-while-you-dont-need-it.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/follow-it-past-the-handoff.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/why-a-small-change-is-never-small.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-screenshot-that-un-launched-my-app.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/i-made-it-safer-by-collecting-less.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/when-your-ai-says-its-done.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/priced-like-a-toy-built-like-a-tool.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-ad-free-promise-i-almost-made.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/why-i-test-the-same-thing-five-times.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-beta.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/your-design-system-is-becoming-a-rules-engine.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/what-id-tell-a-designer-who-wants-to-build.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-gate.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/building-solo-with-ai.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-wall.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aneilrazvi.com/blog/the-foundation.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
 
   <url><loc>https://aneilrazvi.com/build/sketch-and-test</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://aneilrazvi.com/build/build-with-ai</loc><lastmod>2026-12-07</lastmod></url>

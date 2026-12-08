@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-08 · Blog: Issue no. 14 "Accessibility You're Not Allowed to Skip" imported from LinkedIn
+
+Weekly blog sync. The issue went live on LinkedIn on 8 Dec (pulse accessibility-youre-allowed-skip-aneil-razvi-dwh2c).
+
+- New blog/accessibility-youre-not-allowed-to-skip.html, built from the logged-out LinkedIn page (raw HTML in _source/linkedin-import/raw/, POSTS entry in build.py, dek and meta description from schedule.json, cover assets/newsletter/14-not-optional.jpg).
+- The other 20 post pages: only the Most popular rail and prev/next links changed. Meta tags and JSON-LD are identical on all 20.
+- feed.xml and llms-full.txt rebuilt. scripts/blog_sync.py updated blog.html (21 posts, Issue no. 14 as Latest, Coming up: Issue no. 15, Issue no. 16, Thoughts no. 01), index.html, llms.txt and sitemap.xml. A second run changed nothing.
+- Build note: the Mac's /usr/bin/python3 has no bs4, so the build ran with beautifulsoup4 installed into the gitignored _to_delete/pylib via PYTHONPATH.
+
 ## 2026-12-08 · Newsletter: Thoughts no. 01 scheduled for 5 Jan, and a Thoughts cover style
 
 Aneil approved "How to Prove Design Is Working" on 8 Dec (draft in the Résumé project, NEWSLETTER-STATUS-2026-12-08) as the first edition of the new Thoughts section.
