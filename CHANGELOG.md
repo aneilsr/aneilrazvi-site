@@ -2,6 +2,14 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-08 · Newsletter: Sidenote no. 08 scheduled for 16 Dec, cover and loop infographic
+
+Aneil said go on Sidenote no. 08 draft 2 on 8 Dec. LinkedIn edition scheduled for Wed 16 Dec, 7 AM (Thu 17 Dec already has trust post 2 at 8:30 AM).
+- assets/newsletter/sidenote-08-fix-that-fails.jpg (1200x675): exported from the Figma brand hub, Newsletter covers page, frame "Sidenote 08 · A Fix That Fails".
+- assets/blog/sidenote-08-fix-that-fails-loop.png (2400x1760): the loop infographic used inside the post (also in Figma as editable layers).
+- blog.html: Sidenote no. 08 added to Coming up for Dec 16. schedule.json has the entry.
+- The post page is local (site and LinkedIn the same day): _source/linkedin-import/local/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html is ready; the POSTS entry and the raw LinkedIn page get added on 16 Dec so the Tuesday sync never imports it twice.
+
 ## 2026-12-08 · Blog: Issue no. 14 "Accessibility You're Not Allowed to Skip" imported from LinkedIn
 
 Weekly blog sync. The issue went live on LinkedIn on 8 Dec (pulse accessibility-youre-allowed-skip-aneil-razvi-dwh2c).
