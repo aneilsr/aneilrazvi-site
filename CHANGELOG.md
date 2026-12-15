@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-15 · Blog: Issue no. 15 "Why Good Builders Delete Good Work" imported from LinkedIn
+
+Weekly blog sync. The issue went live on LinkedIn on 15 Dec (pulse why-good-builders-delete-work-aneil-razvi-aqigc).
+
+- New blog/why-good-builders-delete-good-work.html, built from the logged-out LinkedIn page (raw HTML in _source/linkedin-import/raw/, POSTS entry in build.py, dek and meta description from schedule.json, cover assets/newsletter/15-delete-good-work.jpg).
+- The other 21 post pages: only link lists changed (Most popular, You might also like, Read more, prev/next). Meta tags and JSON-LD are identical on all 21.
+- feed.xml and llms-full.txt rebuilt. scripts/blog_sync.py updated blog.html, index.html, llms.txt and sitemap.xml. A second run changed nothing.
+- "The AI Was the Easy Part" is also on LinkedIn (9 Dec, pulse ai-easy-part-aneil-razvi-yynpf). Not imported: blog/the-ai-was-the-easy-part.html is already the fuller, hand-built version. Its raw page is saved in raw/ so the sync does not flag it again.
+
 ## 2026-12-08 · Newsletter: Sidenote no. 08 scheduled for 16 Dec, cover and loop infographic
 
 Aneil said go on Sidenote no. 08 draft 2 on 8 Dec. LinkedIn edition scheduled for Wed 16 Dec, 7 AM (Thu 17 Dec already has trust post 2 at 8:30 AM).

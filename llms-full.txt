@@ -2,6 +2,32 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## Why Good Builders Delete Good Work
+
+Issue no. 15 · 2026-12-15 · https://aneilrazvi.com/blog/why-good-builders-delete-good-work.html
+
+I spent a full day polishing a piece of my app until it was genuinely nice. Then I deleted it. It was not broken. It was not ugly. The problem was worse than that: nothing in the actual app was using it, and I had never bothered to check before I fell in love with it.
+
+Here is how it happens, and it happens to everyone. You see a part of your product that looks a little old. You improve it. You give it care and taste and time. It feels great, because polishing something is one of the most satisfying parts of building. And then, at some point, you go to see it live and realize the app was never showing that piece to anyone. The real version people saw was defined somewhere else entirely. I had lovingly renovated a room nobody walks through.
+
+The instinct at that moment is to keep it anyway. You already did the work. It is nice. Deleting it feels like admitting you wasted a day. So you leave it in, and now your product carries a beautiful thing that does nothing, which someone later has to understand, maintain, and be confused by.
+
+I have learned to just delete it. The day is already gone either way. The only question left is whether you also keep paying for that day, forever, in the form of a thing that sits in your product pretending to matter. Keeping it does not get your time back. It just adds clutter to honor the loss.
+
+The deeper lesson is about the order of operations. The mistake was not the polishing. The mistake was polishing before checking whether the thing was even used. One glance up front, "is this actually the piece people see?", would have saved the whole day. So now that glance is the first thing, not the last. Before I improve anything, I confirm it is real, live, and load-bearing. Care is expensive, and it should be spent on the rooms people actually walk through.
+
+This is hard for a specific reason: we tie our sense of progress to output, to having made a thing. But in a product, a beautiful unused thing is not progress. It is inventory you now have to carry. The builders I trust most are strangely willing to throw away good work, because they have learned that the work was never the point. The working product is.
+
+Delete the nice thing nobody uses. Your product gets lighter, and lighter is faster.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+I run this as a team workshop → aneilrazvi.com/work-with-me.html#workshop
+
+P.S. On Sunday I spoke at Improve AI Confidence Today, a free online summit for small business owners that runs through 29 December. My session, One Source of Truth, is about the one page every AI tool should read before it touches your business. Register free for the sessions still to come .
+
+---
+
 ## Accessibility You're Not Allowed to Skip
 
 Issue no. 14 · 2026-12-08 · https://aneilrazvi.com/blog/accessibility-youre-not-allowed-to-skip.html
