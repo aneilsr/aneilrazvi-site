@@ -2,6 +2,82 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## Cutting Design to Pay for AI Is a Fix That Fails
+
+Sidenote no. 08 · 2026-12-16 · https://aneilrazvi.com/blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html
+
+Earlier this month a reel stopped me. Karen (@karen_wellled) , a systems-thinking coach, had drawn the Harvard Business Review story about companies cutting design budgets to pay for AI as a loop, and it was the cleanest picture of a mistake I keep seeing up close.
+
+The article's point is simple. Design's contribution to profit is real, but it rarely shows up inside a quarter. So when the AI budget needs feeding, design looks like an easy saving. It's showing up at the top too: about 40 of the world's 100 largest companies had a senior design leader on the top team in 2020, and about 24 do now.
+
+### The loop
+
+Systems thinkers call it a fix that fails. There are two loops.
+
+The quick one works: pressure to fund AI, cut design, budget freed, pressure eases. Everyone moves on.
+
+The slow one takes a quarter or two: the experience gets weaker, existing customers leave, new ones don't sign, revenue slows, and the pressure comes back.
+
+Then comes the bill. Someone says, "The experience is losing us customers. We need to redesign it." Now you're rehiring, rebuilding and winning people back. You paid for the cut twice.
+
+### Why AI makes it worse
+
+Here's what I'd add, and it's what I told a UT Dallas class this month : with AI, the weaker experience has a specific shape. People stop trusting it. AI features rarely fail on the model. They fail on trust.
+
+People can't tell what the system did, why it did it, or how to correct it. So they do one of two things. They ignore it, or they accept everything without reading. Opposite behavior, same problem: nobody can tell when to trust it.
+
+The decisions that fix that aren't model decisions:
+
+- Where does the AI act on its own, and where does a person approve?
+
+- What does it say when it isn't sure?
+
+- How does someone undo it?
+
+- Who owns winning back trust when it gets something wrong?
+
+Those are design decisions. Cut the people who make them and trust goes first. Customers feel it before the dashboard does, and revenue follows a quarter or two later.
+
+### Who gets it right
+
+The examples in my class were mostly cautionary. Air Canada's chatbot gave a customer wrong bereavement-fare information , and a tribunal held the airline liable for what its bot said. Klarna said in February 2024 that its AI assistant was doing the work of 700 agents. In May 2025 its CEO said cost had weighed too heavily and quality slipped, and Klarna started bringing people back into customer service.
+
+The counterexample is DBS. The bank has guided its AI with four principles since 2019 : purposeful, unsurprising, respectful, explainable. It keeps people closely overseeing what the AI does, and it reported S$750 million in economic value from AI in 2024 . Trust wasn't the brake on its AI. It was the engine.
+
+### What to do instead of cutting
+
+- Match the AI's freedom to the cost of a mistake. Cheap and reversible: let it act. Expensive or customer-facing: it drafts, a person approves.
+
+- Decide what it says when it's unsure. Say less, don't guess more.
+
+- Measure trust every quarter. Track override rate, correction time, shadow spreadsheets and week-four use. That's how design stops looking like an easy saving.
+
+- Give one senior person the job. It doesn't have to be a full team or a full-time hire.
+
+That last one is what I do. As a fractional head of design for AI products , two days a week, I own how the AI behaves for the people using it. If you're not sure you need that yet, start with a one-week First Look .
+
+The AI was the easy part. It usually is.
+
+### Read the sources
+
+- Harvard Business Review, Benedict Sheppard, "Companies Are Cutting Design Budgets to Pay for AI, and It's Costing Them" (2 Dec 2026)
+
+- Karen's loop, the reel that started this
+
+- BBC on the Air Canada chatbot ruling (Feb 2024)
+
+- Klarna, "Klarna AI assistant handles two-thirds of customer service chats in its first month" (27 Feb 2024)
+
+- Fortune, Klarna hiring people again (9 May 2025)
+
+- DBS, Ethical and Responsible AI in Banking (the PURE principles)
+
+- DBS, Singapore FinTech Festival 2025 (S$750 million in 2024)
+
+- My UT Dallas talk, written out with the slides
+
+---
+
 ## Why Good Builders Delete Good Work
 
 Issue no. 15 · 2026-12-15 · https://aneilrazvi.com/blog/why-good-builders-delete-good-work.html

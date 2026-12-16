@@ -2,6 +2,15 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-16 · Blog: Sidenote no. 08 "Cutting Design to Pay for AI Is a Fix That Fails"
+
+Same-day ship. The sidenote went live on LinkedIn at 7:00 AM CT on 16 Dec (pulse cutting-design-pay-ai-fix-fails-aneil-razvi-lnzmc).
+
+- New blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html, built from the local body (_source/linkedin-import/local/, with the loop infographic /assets/blog/sidenote-08-fix-that-fails-loop.png) and the POSTS entry from _to_delete/sn08, with discuss= set to the live LinkedIn article. Cover assets/newsletter/sidenote-08-fix-that-fails.jpg.
+- The logged-out LinkedIn page is saved in _source/linkedin-import/raw/ so the Tuesday sync does not import it a second time.
+- v3ify.py now wraps only the cover figure in the zoom span (count=1). This post is the first with a second, inline figure; the output for every other post is unchanged.
+- The other post pages: only link lists changed (Read more, You might also like, prev/next). feed.xml and llms-full.txt rebuilt. scripts/blog_sync.py updated blog.html, index.html, llms.txt and sitemap.xml; a second run changed nothing.
+
 ## 2026-12-15 · Blog: Issue no. 15 "Why Good Builders Delete Good Work" imported from LinkedIn
 
 Weekly blog sync. The issue went live on LinkedIn on 15 Dec (pulse why-good-builders-delete-work-aneil-razvi-aqigc).

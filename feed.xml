@@ -6,7 +6,20 @@
   <atom:link href="https://aneilrazvi.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Designing and building real products with AI as a partner. The decisions, the trade-offs, and what actually ships.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 15 Dec 2026 19:44:40 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:21:41 +0000</lastBuildDate>
+  <item>
+    <title>Cutting Design to Pay for AI Is a Fix That Fails</title>
+    <link>https://aneilrazvi.com/blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html</guid>
+    <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+    <description>Companies are trimming design to fund AI. The savings show up this quarter. The cost shows up in the AI itself, because AI fails on trust, and trust is what design builds.</description>
+    <category>Sidenotes</category>
+    <category>AI</category>
+    <category>ProductDesign</category>
+    <category>DesignLeadership</category>
+    <category>AIExperience</category>
+    <category>SystemsThinking</category>
+  </item>
   <item>
     <title>Why Good Builders Delete Good Work</title>
     <link>https://aneilrazvi.com/blog/why-good-builders-delete-good-work.html</link>

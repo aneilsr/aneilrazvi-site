@@ -77,6 +77,7 @@ A weekly LinkedIn newsletter about designing and building a real product with AI
 - Sidenote no. 05, "The One-Click Accessibility Fix I'll Never Use" (2026-12-01): There is a product that promises to make any website accessible with one line of code. I build products for disabled people, and I will not use one. https://aneilrazvi.com/blog/the-one-click-accessibility-fix-ill-never-use.html
 - Issue no. 14, "Accessibility You're Not Allowed to Skip" (2026-12-08): The trick to actually shipping accessible products is not discipline. It is making the inaccessible version impossible to ship in the first place. https://aneilrazvi.com/blog/accessibility-youre-not-allowed-to-skip.html
 - Issue no. 15, "Why Good Builders Delete Good Work" (2026-12-15): I spent a day making something genuinely nice, then deleted it. Not because it was bad. Because nobody was using it, and I had never checked. https://aneilrazvi.com/blog/why-good-builders-delete-good-work.html
+- Sidenote no. 08, "Cutting Design to Pay for AI Is a Fix That Fails" (2026-12-16): Companies are trimming design to fund AI. The savings show up this quarter. The cost shows up in the AI itself, because AI fails on trust, and trust is what design builds. https://aneilrazvi.com/blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html
 
 ## Book Aneil Razvi to speak
 
