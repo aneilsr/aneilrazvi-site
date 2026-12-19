@@ -2,6 +2,14 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-19 · About: AIGA Dallas Mentor Match
+
+Aneil asked on 19 Dec to add his AIGA Dallas Mentor Match mentoring to the site (he is listed as a mentor at dallas.aiga.org/mentor-match-2/ and has been matched with two mentees since October).
+- about.html: Community credentials now lead with "AIGA Dallas Mentor Match" (linked to the program page) and the line "Mentor for designers moving into senior and lead roles". The "In the field" fact now reads "AIGA Dallas mentor · ADPList mentor" (he is a former AIGA DFW board member, which the Community list still says).
+- assets/v3/pages.css: one rule so links in the credential cards inherit the text colour with a teal underline.
+- llms.txt: "Who he is" says he mentors through AIGA Dallas Mentor Match and ADPList.
+- sitemap.xml: about.html lastmod 2026-12-19.
+
 ## 2026-12-16 · Blog: Sidenote no. 08 "Cutting Design to Pay for AI Is a Fix That Fails"
 
 Same-day ship. The sidenote went live on LinkedIn at 7:00 AM CT on 16 Dec (pulse cutting-design-pay-ai-fix-fails-aneil-razvi-lnzmc).

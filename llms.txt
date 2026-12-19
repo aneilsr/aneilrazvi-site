@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Aneil Razvi leads product design and AI experience. His core belief is that design should be sized to a company's maturity: not every organization needs a full design team yet, and the honest, useful move is to build exactly the level of design that starts to pay off, whether that is AI-assisted work, a fractional lead, a small group of independent contractors, an external firm, or an in-house function. He pairs senior design judgment with hands-on product work, and designed and shipped Cubby solo using AI-assisted tools.
+Aneil Razvi leads product design and AI experience. His core belief is that design should be sized to a company's maturity: not every organization needs a full design team yet, and the honest, useful move is to build exactly the level of design that starts to pay off, whether that is AI-assisted work, a fractional lead, a small group of independent contractors, an external firm, or an in-house function. He pairs senior design judgment with hands-on product work, and designed and shipped Cubby solo using AI-assisted tools. He mentors designers through the AIGA Dallas Mentor Match program (https://dallas.aiga.org/mentor-match-2/) and on ADPList.
 
 ## What he does
 

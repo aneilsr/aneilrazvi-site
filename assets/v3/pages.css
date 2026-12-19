@@ -95,6 +95,7 @@
 .v3p-about .abx-sec.light .cred h3{font:500 11px/1 var(--mono);letter-spacing:.16em;color:#007480}
 .v3p-about .abx-sec.light .cred li{color:var(--ink);border-bottom-color:var(--line-l)}
 .v3p-about .abx-sec.light .cred li span{color:var(--muted-l)}
+.v3p-about .abx-sec.light .cred li a{color:inherit;text-decoration:underline;text-decoration-color:#007480;text-underline-offset:3px}
 /* closing band with a photo, like the home contact band */
 .v3p-about .abx-cta{position:relative;isolation:isolate;overflow:hidden;text-align:left;padding:7rem 0;background:#070C12}
 .v3p-about .abx-cta::before{content:"";position:absolute;inset:0;z-index:-2;background:url(/assets/v3/img/workshop-context-wall_graded_4x5.jpg) 70% 40%/cover no-repeat;opacity:.55}
