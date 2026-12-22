@@ -2,6 +2,30 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## The Boring Document That Makes Teams Fast
+
+Issue no. 16 · 2026-12-22 · https://aneilrazvi.com/blog/the-boring-document-that-makes-teams-fast.html
+
+The most senior people I have worked with all share one deeply unglamorous habit, and it is the same one beginners skip: when they make a real decision, they write down why.
+
+Not what they built. Why they built it that way, what else they considered, and what would have to change for them to reconsider. A short, boring note. It feels like bureaucracy in the moment, like the thing you do instead of real work. It is actually one of the highest-leverage things you can do, and it took me years to believe that.
+
+Here is the problem it solves. Every project accumulates decisions that made total sense at the time and look insane later. Why is this built the strange way? Why did we rule out the obvious approach? Six months on, nobody remembers, so one of two bad things happens. Either you waste a week re-litigating a debate you already had and settled, or worse, someone "fixes" the strange thing, not knowing it was strange on purpose, and quietly breaks the reason it existed.
+
+A one-paragraph "here is why we did this" note prevents both. It is a letter to the future, and the future is always more confused than you think, because the future includes you, who will absolutely forget your own reasoning. I have opened my own notes from three months earlier and been genuinely grateful to a past version of me who took ten minutes to explain himself.
+
+This got sharper for me building with AI. When you write down your reasons clearly enough that a new person could pick up the project cold, you have also, in the same act, written them down clearly enough that a machine can work with them. The document that makes your project understandable to a human is the same document that makes it understandable to an AI. The boring note pays off twice.
+
+The reason people skip it is honest: writing the decision down takes twenty minutes, and handling the confusion later takes five. So in the moment, skipping always wins. It just quietly loses over the life of the project, one forgotten reason at a time, until the whole thing is held together by the memory of whoever has been there longest, and that is a terrible place to keep important things.
+
+So write the boring document. Not everything. The decisions, the ones with a real "why" behind them. It is the cheapest insurance you will ever buy, and the most senior people you admire are almost certainly already paying for it.
+
+I write Building in the Open about designing and shipping a real product in public, one honest week at a time.
+
+I run a workshop on decisions like this → aneilrazvi.com/work-with-me.html#workshop
+
+---
+
 ## Cutting Design to Pay for AI Is a Fix That Fails
 
 Sidenote no. 08 · 2026-12-16 · https://aneilrazvi.com/blog/cutting-design-to-pay-for-ai-is-a-fix-that-fails.html
