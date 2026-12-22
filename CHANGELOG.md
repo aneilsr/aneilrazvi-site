@@ -2,6 +2,14 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-22 · Blog: Issue no. 16 "The Boring Document That Makes Teams Fast" imported from LinkedIn
+
+Weekly blog sync. The issue went live on LinkedIn on 22 Dec (pulse boring-document-makes-teams-fast-aneil-razvi-u8hrc).
+
+- New blog/the-boring-document-that-makes-teams-fast.html, built from the logged-out LinkedIn page (raw HTML in _source/linkedin-import/raw/, POSTS entry in build.py, dek and meta description from schedule.json, cover assets/newsletter/16-the-boring-document.jpg).
+- The other 23 post pages: only link lists changed. Meta tags and JSON-LD are identical on all 23.
+- feed.xml and llms-full.txt rebuilt. scripts/blog_sync.py updated blog.html, index.html, llms.txt and sitemap.xml (24 posts, coming up: Thoughts no. 01). A second run changed nothing.
+
 ## 2026-12-19 · About: AIGA Dallas Mentor Match
 
 Aneil asked on 19 Dec to add his AIGA Dallas Mentor Match mentoring to the site (he is listed as a mentor at dallas.aiga.org/mentor-match-2/ and has been matched with two mentees since October).
