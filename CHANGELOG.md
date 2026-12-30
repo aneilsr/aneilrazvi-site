@@ -2,6 +2,12 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-30 · Home and contact cards: "looking for", no region on the websites card
+
+Aneil: the design leadership card read like he was hiring ("it should be like looking for"), and "take out Dallas Fort Worth, I don't want to pigeonhole us."
+- Home strip: "I'm looking for design leadership"; the Brand & Websites card no longer says "For Dallas-Fort Worth businesses."
+- Contact: "Looking for a design leader or a speaker".
+
 ## 2026-12-30 · Menus split by visitor: Design Leadership and Brand & Websites
 
 Aneil saw the menu swap on his phone (Work With Me, then Websites, replaced the menu under the top bar) and asked to re-architect it. He picked the name Brand & Websites, approved the mockups on 30 Dec, and said to change the website.
