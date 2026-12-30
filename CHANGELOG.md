@@ -2,6 +2,16 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-30 · Blog: The Four Doors, a five-part series, published here first
+
+Aneil asked on 30 Dec to put all five pieces on the site today, ahead of the LinkedIn release by the end of the year.
+
+- New kind "doors" with the series name "The Four Doors" in _source/linkedin-import/build.py SERIES and scripts/blog_sync.py SERIES.
+- Five local posts (bodies in _source/linkedin-import/local/): blog/four-doors.html (overview), blog/door-1-ai-product.html, blog/door-2-builder.html, blog/door-3-workflow.html, blog/door-4-experience-builder.html. The overview links each door; every door links back to the overview and on to the next.
+- Covers in a new fourth cover family (slate ground): assets/newsletter/four-doors-00 to 04 *.jpg. Inline graphics: assets/blog/four-doors-infographic.png and door-1 to door-4 *.png, one per post, with alt text and captions.
+- The other post pages: only link lists changed. feed.xml and llms-full.txt rebuilt. scripts/blog_sync.py updated blog.html (Latest is the overview), index.html, llms.txt and sitemap.xml (29 posts). A second run changed nothing.
+- Door 3 keeps the client unnamed. Door 2 links to work-with-me.html until the brand + website page ships.
+
 ## 2026-12-22 · Blog: Issue no. 16 "The Boring Document That Makes Teams Fast" imported from LinkedIn
 
 Weekly blog sync. The issue went live on LinkedIn on 22 Dec (pulse boring-document-makes-teams-fast-aneil-razvi-u8hrc).

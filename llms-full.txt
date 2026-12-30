@@ -2,6 +2,338 @@
 
 > The complete text of Aneil Razvi's articles, published at https://aneilrazvi.com/blog.html (most first appear on LinkedIn). Cite the aneilrazvi.com URL for each piece.
 
+## UX Didn't Shrink. It Split Into Four Doors.
+
+The Four Doors · Overview · 2026-12-30 · https://aneilrazvi.com/blog/four-doors.html
+
+I've been watching a lot of reels lately, and everybody's talking about the same thing.
+
+In 2025, the World Economic Forum had UX and UI designers at number 8 on its list of fastest-growing jobs. In the new report, it's nowhere near the top.
+
+My first reaction was the honest one. Oh darn.
+
+Then I read the report, and the story turned. The same report says the skills employers want most are AI literacy, analytical and systems thinking, and creative thinking. Seven of the top ten core skills aren't technical at all.
+
+So the title is falling and the skills are rising. That's not a contradiction. It's a relocation.
+
+The reels all say that relocation opens three doors. I'd add a fourth. And here's the part that made me sit up: I've already walked through all four.
+
+### Door 1: Deciding what gets built
+
+The AI product door. If you've ever cut a feature, you're halfway there.
+
+At SPOTIO I helped shape DASH, an AI co-pilot that's now generally available. The design work wasn't the chat window. It was getting seven departments behind one vision and deciding what the AI should do first.
+
+Read it: Door 1, Deciding What Gets Built .
+
+### Door 2: Making it work
+
+The builder door. The reels say learn React and CSS. I took a different route.
+
+This year I designed and shipped Cubby, my passion project, solo using AI-assisted tools. A live iOS app and a production web app, all the way through subscriptions and launch. I don't hand-write code. I direct it, test it on a real phone, and check it twice.
+
+Read it: Door 2, Making It Work Without Writing the Code .
+
+### Door 3: Designing what happens between the screens
+
+The workflow door. A customer asks for a refund. Someone has to design what happens next.
+
+My own business outreach runs on a workflow like this. So does a client's holiday mail, which he sent from his phone while walking his dog. The design decision in both is the same: where does a person check?
+
+Read it: Door 3, Designing What Happens Between the Screens .
+
+### Door 4: Building an experience, not a screen
+
+The door the reels skip. Smoosh Valley is my game studio: one world, one cast of friends, and a family of games that all feel like home. When AI makes screens cheap, the scarce thing is an experience that stays consistent everywhere. That takes big builds up front, so the small builds can happen fast.
+
+Read it: Door 4, Building an Experience, Not a Screen .
+
+### The hallway every door shares
+
+Every door opens off the same hallway: AI literacy. It's the top core skill in the new report. You don't need it to pick a door. You need it to walk through one.
+
+And behind every door, the job is the same three things it always was:
+
+- Frame the problem before anyone builds.
+
+- Connect the pieces, so one change doesn't break three others.
+
+- Judge what got made before a customer sees it. The Santa Claus rule: check it twice.
+
+AI takes more of the making every month. That leaves designers with the part that was always the real job.
+
+### One small thing this week
+
+You don't have to quit your job to try a door. Pick one and do the small version:
+
+- Door 1: write ten real questions your users ask, and score how an AI answers them.
+
+- Door 2: make one screen work with real data.
+
+- Door 3: automate one boring task, and mark the step where a person checks.
+
+- Door 4: find the one piece you rebuild every time, and build it once, properly.
+
+Each door has its own piece, linked above, with what I got wrong along the way.
+
+Which door are you standing in front of?
+
+---
+
+## Door 1: Deciding What Gets Built
+
+The Four Doors · Part 1 · 2026-12-30 · https://aneilrazvi.com/blog/door-1-ai-product.html
+
+Part 1 of The Four Doors. Start with the overview if you missed it.
+
+The reels going around put it simply. If you've ever cut a feature, you already have half of what an AI product manager needs. What you add is product metrics and how AI actually works.
+
+I agree. Here's what that looked like for me.
+
+### Cutting is the job
+
+At Kalkomey I moved from Director of Product to Director of UX. I owned the roadmap for a fifteen-person group across product, design, content and research, reporting to the chief executive.
+
+The biggest result didn't come from adding things. It came from moving the business to user-centered design, and content sales went up more than 225 percent.
+
+Later, at Omnitracs, we were folding separate products into one platform. Engineering wanted to move fast. We slowed down to speed up: one plan for the work in flight, the work coming next, and the future. Then one question on every piece: is this reusable or throwaway?
+
+That question cut more work than any roadmap meeting.
+
+### AI changes what "done" means
+
+At SPOTIO I helped shape DASH, an AI co-pilot for field sales teams that's now generally available.
+
+The first thing I learned is that an AI feature isn't a screen. It's a behavior. And a behavior has to be agreed on by more than the product team.
+
+So we ran discovery sessions with seven departments: customer experience, sales, marketing, product, engineering, design and leadership. We tested concepts with real end users. Then we turned it all into a six-part framework every AI idea had to pass:
+
+- Clean data
+
+- Reduced cognitive load
+
+- Just-in-time guidance
+
+- Connected workflows
+
+- Next best action
+
+- Role-based responses
+
+A list like that does the cutting for you. An idea that doesn't serve any of the six can wait.
+
+### The genie problem
+
+Here's the part that's new. AI is a genie. It gives you exactly what you asked for, which is rarely what you meant.
+
+With a normal feature, you review the screen. With an AI feature, you review the answers, and there are thousands of them. So the product manager's job moves from "does it look right?" to "is it right often enough, and what happens when it isn't?"
+
+That's why the most useful AI product skill I know is boring. Write the questions down before you build.
+
+### One small thing this week
+
+Write ten real questions your users ask. Not made-up ones. Pull them from support tickets, sales calls or your own inbox.
+
+Run them through whatever AI tool your team uses. Score each answer: right, wrong, or "I'm not sure."
+
+Those ten questions and scores are the start of a product requirement. You'll learn more from them than from a week of feature ideas.
+
+Next, Door 2: making it work, without writing the code .
+
+What's the last feature you cut, and do you still think it was the right call?
+
+---
+
+## Door 2: Making It Work Without Writing the Code
+
+The Four Doors · Part 2 · 2026-12-30 · https://aneilrazvi.com/blog/door-2-builder.html
+
+Part 2 of The Four Doors. Start with the overview if you missed it.
+
+The advice going around for the builder door is to learn the basics of React and CSS, so your designs can save real data.
+
+Half right. The goal is right: make one screen work with real data. The route has changed.
+
+### What I built
+
+This year I designed and shipped Cubby, my passion project, solo using AI-assisted tools. It's a caregiver-curated video app. An adult picks the videos. There's no search, no recommendations and no autoplay.
+
+It's a live iOS app and a production web app, from the first sketch through subscriptions and launch.
+
+I don't hand-write code. I directed the build with AI tools, the way I'd direct a team: clear intent, small steps, and a review at every step.
+
+### What the work actually was
+
+Building with AI didn't remove the design work. It moved it.
+
+- A design system the AI could follow. A token-based, accessibility-first system with three sensory modes, calm, balanced and engage, and every color pairing held to WCAG 4.5:1 contrast in all three.
+
+- Behavior you can trust. An AI topic check that shows its work. Before anything is blocked, the admin sees a preview, a count of what got hidden, and a receipt for each one.
+
+- Changing course fast. When the audience changed, I rebuilt the whole design system in an afternoon, with the same functionality underneath.
+
+None of that is React. All of it is design.
+
+### The skill nobody lists
+
+The hardest part of building with AI is knowing when it's actually done.
+
+Your AI will tell you it's finished. It's confident. Sometimes it's right. So the builder's real skills look like this:
+
+- Read enough of what it made to know where the data lives.
+
+- Test on a real phone, not a preview.
+
+- Break it on purpose: no signal, a wrong password, an empty list.
+
+- Check it twice before a customer sees it.
+
+That's the Santa Claus rule, and it's saved me more than once.
+
+### The same door, for other people
+
+Once you've built one thing this way, you see it everywhere. My own site, aneilrazvi.com, runs the same way: I change it by asking.
+
+That's now part of my practice. I build websites for local businesses that are fully in their name, set up so they can change them by asking an AI in plain English. Here's how I work with businesses.
+
+### One small thing this week
+
+Make one screen work with real data.
+
+Not a mockup. A form that saves to a spreadsheet. A list that pulls from a real file. Pick the smallest real thing, ask an AI tool to build it, and then test it until it breaks.
+
+You'll learn more about your designs in that afternoon than in a month of prototypes.
+
+Next, Door 3: designing what happens between the screens .
+
+What's the smallest real thing you could ship this week?
+
+---
+
+## Door 3: Designing What Happens Between the Screens
+
+The Four Doors · Part 3 · 2026-12-30 · https://aneilrazvi.com/blog/door-3-workflow.html
+
+Part 3 of The Four Doors. Start with the overview if you missed it.
+
+The reels put this door in one line. A customer asks for a refund. Someone has to design that.
+
+It's the door I find most interesting, because there's barely a screen in it. The work happens between the screens.
+
+### The new job has a name now
+
+The World Economic Forum's new report lists process automation specialists among the fastest-growing jobs, up 43 percent. It also names the new tasks people will do: interpreting what AI produces, orchestrating teams of people and AI, and verifying what AI makes.
+
+Read that list again. Every one of those is a design problem.
+
+### Where does a person check?
+
+At SPOTIO, the AI work I'm proudest of wasn't the clever part. It was the careful part.
+
+We designed for output that isn't predictable: human-in-the-loop approval, graceful degradation when the model isn't sure, and decision support that keeps a person in control.
+
+The question underneath all of it was simple. When should the AI just do it, and when should it stop and ask?
+
+Get that wrong one way and people stop trusting it. Get it wrong the other way and nobody saves any time.
+
+### A workflow I run every day
+
+My own business outreach runs on a workflow.
+
+It starts with a list of local businesses. AI checks each one's website and flags the ones it's holding back: a domain that lapsed, a site that won't load, a directory page where a real site should be. It finds the public contact, drafts a short note that names the one thing it noticed, and lines up the follow-up.
+
+Then the most important step: I approve. Nothing goes out without me reading it.
+
+The automation does the boring part. The approval step is the design.
+
+### A workflow a client runs from a walk
+
+I built a brand package for a client who runs a technology company: a new logo, guidelines, templates, and a brand file their AI reads.
+
+The best proof came at the holidays. He forwarded my email to the address his AI can read, told it to use the holiday template, and sent his holiday notes from his phone while walking his dog.
+
+He didn't open a design tool. He didn't wait on me. The brand was already in the workflow.
+
+### One small thing this week
+
+Automate one boring task. Then mark the one step where a person checks.
+
+Draw it on paper first. Boxes for each step, an arrow between them, and one box in a different color that says "a person looks at this." Tools like n8n or Zapier can run it later. The drawing is the design.
+
+Next, the door the reels skip: building an experience, not a screen .
+
+What's one task you'd hand to an AI tomorrow, as long as you got to approve it?
+
+---
+
+## Door 4: Building an Experience, Not a Screen
+
+The Four Doors · Part 4 · 2026-12-30 · https://aneilrazvi.com/blog/door-4-experience-builder.html
+
+Part 4 of The Four Doors. Start with the overview if you missed it.
+
+Every reel I've watched about the future of design stops at three doors. Product, builder, workflow.
+
+There's a fourth. I've been walking through it all year, and it's the one I'm most excited about.
+
+### A universe, not a game
+
+Smoosh Valley is my game studio. It isn't one game. It's one floating island of lands, one cast of squishy mochi friends, and a family of casual phone games that each live in a part of the world.
+
+It's modeled on how the big studios run one brand across many games: one player account, one shared cast, one website.
+
+The first game, Smooshdoku, is live on iPhone, iPad and Android. It's a cozy logic puzzle for ages 13 and up. You place one friend in every row, column and color, and you travel a map through every land. Every board has one answer you can find with logic. No loot boxes, no rigged difficulty, and no account needed to play.
+
+### The experience is the product
+
+Here's what I learned. Anyone can make a cute character now. AI will draw you a hundred by lunch.
+
+What players actually feel is something else. It's the same friend cheering when you win, in every game. The same coins. The same music for each land. The same voice telling the story. A player who loves one game should walk into the next one and feel at home.
+
+That's not a screen. That's an experience, and it only works if it's consistent everywhere.
+
+### Big builds first, so small builds are fast
+
+The way you get that consistency is boring, and it's front-loaded.
+
+Before the second game, I stopped and built the foundations:
+
+- One library for every shared part. Colors, type, every friend, every land, the shared buttons and game pieces. A game never copies a part. It uses the library's version, so when the library changes, every game updates.
+
+- One set per character. Each friend lives in a single component, with every face, pose and tier inside it. One game alone holds thousands of linked character pieces, and none broke in the switch.
+
+- A wardrobe built once. Hats and scarves any friend can wear, made once and reused in every game.
+
+- A game kit. A template that turns a game's rulebook into its screens, so the next game starts from parts that already exist.
+
+- Design before code. Every screen of a new game is designed before anything gets built.
+
+It felt slow at the time. Then the payoff showed up. Smooshdoku shipped five updates in its first three weeks. In about seven weeks, the studio went from a name and a few domains to a live game on both stores, a full website, and a second game in build.
+
+Big builds up front. Small builds fast after. That's the whole trick.
+
+### Being my own client
+
+There's one more twist. I'm also running Smoosh Valley through the same brand package I build for clients, as if I were the client.
+
+The first big decision came fast: brand the game, or brand the world? I chose the world. Smooshdoku is the first door into it, not the whole house.
+
+It's the same thing I tell every business I work with. Do the big build once, write it down so your AI follows it, and every small thing after that gets easier.
+
+### One small thing this week
+
+Find the one piece you rebuild every single time. A button. An email header. A slide layout. A character.
+
+Build it once, properly. Name it. Put it where everyone, and every AI tool, can find it.
+
+Then watch how fast the next thing goes.
+
+That's the end of the series. Four doors, one hallway, and the same job behind every one of them.
+
+Which door would you add?
+
+---
+
 ## The Boring Document That Makes Teams Fast
 
 Issue no. 16 · 2026-12-22 · https://aneilrazvi.com/blog/the-boring-document-that-makes-teams-fast.html

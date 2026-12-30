@@ -6,7 +6,77 @@
   <atom:link href="https://aneilrazvi.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Designing and building real products with AI as a partner. The decisions, the trade-offs, and what actually ships.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 19:46:22 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:16:06 +0000</lastBuildDate>
+  <item>
+    <title>UX Didn&#x27;t Shrink. It Split Into Four Doors.</title>
+    <link>https://aneilrazvi.com/blog/four-doors.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/four-doors.html</guid>
+    <pubDate>Wed, 30 Dec 2026 21:00:00 +0000</pubDate>
+    <description>Everybody&#x27;s reels this month say UX design is falling off the fastest-growing list. I&#x27;ve already walked through every door they say we have left. I found one more.</description>
+    <category>The Four Doors</category>
+    <category>AILiteracy</category>
+    <category>UXDesign</category>
+    <category>ProductDesign</category>
+    <category>FutureOfWork</category>
+    <category>AgenticAI</category>
+    <category>Careers</category>
+  </item>
+  <item>
+    <title>Door 1: Deciding What Gets Built</title>
+    <link>https://aneilrazvi.com/blog/door-1-ai-product.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/door-1-ai-product.html</guid>
+    <pubDate>Wed, 30 Dec 2026 20:59:00 +0000</pubDate>
+    <description>The AI product door. If you&#x27;ve ever cut a feature, you&#x27;re halfway through it. The other half is learning to judge answers, not just screens.</description>
+    <category>The Four Doors</category>
+    <category>AILiteracy</category>
+    <category>AIProductManagement</category>
+    <category>ProductManagement</category>
+    <category>GenerativeAI</category>
+    <category>ProductDesign</category>
+    <category>Leadership</category>
+  </item>
+  <item>
+    <title>Door 2: Making It Work Without Writing the Code</title>
+    <link>https://aneilrazvi.com/blog/door-2-builder.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/door-2-builder.html</guid>
+    <pubDate>Wed, 30 Dec 2026 20:58:00 +0000</pubDate>
+    <description>The builder door. The advice says learn React and CSS. I shipped a live app without hand-writing a line of it. What you actually need is the judgment to know when it&#x27;s done.</description>
+    <category>The Four Doors</category>
+    <category>AILiteracy</category>
+    <category>VibeCoding</category>
+    <category>NoCode</category>
+    <category>ProductDesign</category>
+    <category>BuildingInPublic</category>
+    <category>AgenticAI</category>
+  </item>
+  <item>
+    <title>Door 3: Designing What Happens Between the Screens</title>
+    <link>https://aneilrazvi.com/blog/door-3-workflow.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/door-3-workflow.html</guid>
+    <pubDate>Wed, 30 Dec 2026 20:57:00 +0000</pubDate>
+    <description>The workflow door. A customer asks for a refund. Someone has to design what happens next, and the most important decision is where a person checks.</description>
+    <category>The Four Doors</category>
+    <category>AILiteracy</category>
+    <category>AIAgents</category>
+    <category>AgenticAI</category>
+    <category>Automation</category>
+    <category>AIWorkflows</category>
+    <category>ServiceDesign</category>
+  </item>
+  <item>
+    <title>Door 4: Building an Experience, Not a Screen</title>
+    <link>https://aneilrazvi.com/blog/door-4-experience-builder.html</link>
+    <guid isPermaLink="true">https://aneilrazvi.com/blog/door-4-experience-builder.html</guid>
+    <pubDate>Wed, 30 Dec 2026 20:56:00 +0000</pubDate>
+    <description>The door the reels skip. When AI makes screens cheap, the scarce thing is an experience that feels the same everywhere. That takes big builds up front, so the small builds can happen fast.</description>
+    <category>The Four Doors</category>
+    <category>AILiteracy</category>
+    <category>ExperienceDesign</category>
+    <category>GameDesign</category>
+    <category>DesignSystems</category>
+    <category>AgenticAI</category>
+    <category>ProductDesign</category>
+  </item>
   <item>
     <title>The Boring Document That Makes Teams Fast</title>
     <link>https://aneilrazvi.com/blog/the-boring-document-that-makes-teams-fast.html</link>
