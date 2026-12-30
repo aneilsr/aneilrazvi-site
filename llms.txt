@@ -100,6 +100,14 @@ Recent appearances: The Visory Podcast with Tyler Hart of Visory AI, "How to Tur
 
 Speaker page, with bios, an on-stage introduction and a booking FAQ: https://aneilrazvi.com/speaking.html. Speaker packet (PDF, 4 pages: bios, talks, introduction, booking details): https://aneilrazvi.com/assets/speaking/aneil-razvi-speaker-packet.pdf. To book: hi@aneilrazvi.com.
 
+## Websites you own (for Dallas-Fort Worth businesses)
+
+Aneil builds fast websites for local businesses and practices that are fully in the client's name (domain, files on GitHub, hosting on Cloudflare, email on Google Workspace) and set up so the owner can change them by asking an AI in plain English. Built and tested with Claude; ChatGPT, Gemini and Copilot can follow the same rules. Pricing is discussed on a 30-minute call, not published.
+- [Overview](https://aneilrazvi.com/websites/): what you get and how ownership works.
+- [Brand + website](https://aneilrazvi.com/websites/brand.html): logo, brand guidelines, website and pitch deck, plus a brand file the client's AI reads. Client: TechHive (Todd Stewart, President).
+- [For medical practices](https://aneilrazvi.com/websites/medical.html): no health details in website forms, no ad trackers, board-safe claims.
+- [How it works](https://aneilrazvi.com/websites/how-it-works.html), [What's included](https://aneilrazvi.com/websites/whats-included.html), [Start](https://aneilrazvi.com/websites/start.html).
+
 ## Hire Aneil Razvi as a fractional head of design
 
 Aneil Razvi works as a fractional head of design, VP of design or chief experience officer for companies building AI products. Usually two days a week on the same days every week, remote for teams anywhere, starting within days. He sets design direction, decides where AI belongs in the product and how it should behave for the person using it, builds or coaches the team, and stays hands-on. He has led design and AI experience work at SPOTIO, Omnitracs and Southern New Hampshire University. Prices are published at https://aneilrazvi.com/work-with-me.html. How it works, with an FAQ: https://aneilrazvi.com/fractional-head-of-design.html. He is taking on one new fractional client for January 2027. The same page has field notes answering the questions founders ask on intro calls, starting with how to tell a product has a trust problem: https://aneilrazvi.com/fractional-head-of-design.html#field-notes. Field note 02 (December 2026) answers whether to cut design to pay for AI: it is a fix that fails, because the weaker experience shows up as lost trust in the AI, then lost customers, then a redesign, so the company pays for the cut twice: https://aneilrazvi.com/fractional-head-of-design.html#cut-design.

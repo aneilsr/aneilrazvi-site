@@ -840,6 +840,46 @@ export default async function handler(req, res) {
 </table>
 </div>`;
 
+    // ---- /websites/start : "Tell me about your site" (Dec 2026). ----
+    // The visitor gets a short receipt; hi@ gets every answer so the reply can be specific.
+    const isWebsites = (b.source === "websites");
+    const wA = (b.answers && typeof b.answers === "object") ? b.answers : {};
+    const wUpd = { me: "Me", team: "Someone on my team", "not-sure": "Not sure yet" }[wA.updater] || "Not answered";
+    const wFirst = escH(clipS((b.name || "").split(" ")[0], 60)) || "there";
+    const toVisitorWebsites = `<div style="background:#F3EFE6;padding:28px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;margin:0 auto;background:#ffffff;border:2px solid #0F766E;border-radius:6px">
+  <tr><td style="padding:28px 30px 8px">
+    <div style="font:600 12px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0F766E">Websites you own</div>
+    <h1 style="margin:10px 0 0;font:400 26px/1.25 'DM Serif Display',Georgia,'Times New Roman',serif;color:#0E1416">Thanks, ${wFirst}. It came through.</h1>
+  </td></tr>
+  <tr><td style="padding:10px 30px 4px;font:400 15px/1.65 Helvetica,Arial,sans-serif;color:#3B4651">
+    <p style="margin:0 0 12px">I read every one of these myself. I'll reply from this address to set up a 30-minute call about ${b.company ? escH(clipS(b.company, 120)) : "your site"}.</p>
+    <p style="margin:0 0 12px">If you'd rather pick a time now, here's my calendar: <a href="https://cal.com/aneil-razvi/talk" style="color:#0F766E">cal.com/aneil-razvi/talk</a>.</p>
+    <p style="margin:0">Aneil Razvi<br><a href="https://aneilrazvi.com/websites/" style="color:#0F766E;text-decoration:none">aneilrazvi.com/websites</a></p>
+  </td></tr>
+  <tr><td style="padding:18px 30px 24px;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#9AA5AD">You're getting this because you sent the form at aneilrazvi.com/websites/start. One email, no list.</td></tr>
+</table></div>`;
+    const textVisitorWebsites = `Thanks, ${clipS((b.name || "").split(" ")[0], 60) || "there"}. It came through.\n\nI read every one of these myself. I'll reply from this address to set up a 30-minute call.\n\nIf you'd rather pick a time now: https://cal.com/aneil-razvi/talk\n\nAneil Razvi\nhttps://aneilrazvi.com/websites/`;
+    const wRow = (k, v) => `<tr><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#6B7280;width:38%;vertical-align:top">${k}</td><td style="padding:7px 0;border-bottom:1px solid #E2E8EC;color:#0F1923">${v}</td></tr>`;
+    const toAneilWebsites = `<div style="background:#F3EFE6;padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;background:#ffffff;border:2px solid #0F766E;border-radius:6px">
+  <tr><td style="padding:24px 28px 6px">
+    <div style="font:600 12px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#0F766E">Website lead</div>
+    <h1 style="margin:8px 0 0;font:400 24px/1.3 'DM Serif Display',Georgia,'Times New Roman',serif;color:#0E1416">${escH(clipS(b.company || b.name || b.email, 140))}</h1>
+  </td></tr>
+  <tr><td style="padding:10px 28px 22px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font:400 14px/1.5 Helvetica,Arial,sans-serif">
+    ${wRow("Name", escH(clipS(b.name, 120)))}
+    ${wRow("Email", `<a href="mailto:${escH(b.email)}" style="color:#0F766E">${escH(b.email)}</a>`)}
+    ${wRow("Business", escH(clipS(b.company, 160)) || "Not given")}
+    ${wRow("Current site", escH(clipS(wA.current_site, 200)) || "None given")}
+    ${wRow("What the site should do", escH(clipS(wA.goal, 2000)).replace(/\n/g, "<br>") || "Not given")}
+    ${wRow("Who keeps it updated", escH(wUpd))}
+    ${wRow("Came in via", escH(b.utm_source || "direct") + (b.utm_campaign ? " / " + escH(b.utm_campaign) : ""))}
+  </table>
+  <div style="margin-top:14px;font:400 12px/1.5 Helvetica,Arial,sans-serif;color:#9AA5AD">Session ${escH(b.session_id || "unknown")}. Reply to them from hi@ within a business day.</div>
+  </td></tr>
+</table></div>`;
+
     // Resolves true only when Resend accepted the message. A rejection (bad sender,
     // bad address, rate limit) comes back as a normal HTTP response, not a thrown
     // error, so it has to be checked or it disappears without a trace.
@@ -856,7 +896,10 @@ export default async function handler(req, res) {
     }).catch(e => { console.error("resend failed", e); return false; });
 
     try {
-      const pair = isKit
+      const pair = isWebsites
+        ? [ send(b.email, "Got it: your website note", toVisitorWebsites, textVisitorWebsites),
+            send(t, `Website lead: ${clipS(b.company || b.name || b.email, 120)}`, toAneilWebsites) ]
+        : isKit
         ? [ send(b.email, "Your One Source of Truth starter kit", toVisitorKit, textVisitorKit),
             send(t, `Kit download: ${b.email}${kVip ? " (summit VIP)" : ""}`, toAneilKit) ]
         : isBuild

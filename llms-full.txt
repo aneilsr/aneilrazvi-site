@@ -76,6 +76,8 @@ You don't have to quit your job to try a door. Pick one and do the small version
 
 Each door has its own piece, linked above, with what I got wrong along the way.
 
+I now do this work for businesses too. If you’re planning 2027 and want your brand and website set up so your AI can keep them current, here’s how I set it up for Dallas-Fort Worth businesses .
+
 Which door are you standing in front of?
 
 ---
@@ -140,6 +142,8 @@ Those ten questions and scores are the start of a product requirement. You'll le
 
 Next, Door 2: making it work, without writing the code .
 
+Planning 2027 and want your business to be AI-ready? I set up brands and websites that you own and update by asking your AI in plain English. See websites you own .
+
 What's the last feature you cut, and do you still think it was the right call?
 
 ---
@@ -194,7 +198,7 @@ That's the Santa Claus rule, and it's saved me more than once.
 
 Once you've built one thing this way, you see it everywhere. My own site, aneilrazvi.com, runs the same way: I change it by asking.
 
-That's now part of my practice. I build websites for local businesses that are fully in their name, set up so they can change them by asking an AI in plain English. Here's how I work with businesses.
+That's now part of my practice. I build websites for local businesses that are fully in their name, set up so they can change them by asking an AI in plain English. Here’s how it works.
 
 ### One small thing this week
 
@@ -266,6 +270,8 @@ Draw it on paper first. Boxes for each step, an arrow between them, and one box 
 
 Next, the door the reels skip: building an experience, not a screen .
 
+TechHive’s brand file is part of a package I now offer: a rebuilt brand, a website in your name, and rules your AI follows. See brand + website .
+
 What's one task you'd hand to an AI tomorrow, as long as you got to approve it?
 
 ---
@@ -333,6 +339,8 @@ Build it once, properly. Name it. Put it where everyone, and every AI tool, can 
 Then watch how fast the next thing goes.
 
 That's the end of the series. Four doors, one hallway, and the same job behind every one of them.
+
+The same idea works for a business: build the brand once, properly, and every small thing after it is fast. That’s what my brand + website package does .
 
 Which door would you add?
 

@@ -88,6 +88,26 @@
     {
       "source": "/build/launch",
       "destination": "/build/launch.html"
+    },
+    {
+      "source": "/websites/brand",
+      "destination": "/websites/brand.html"
+    },
+    {
+      "source": "/websites/medical",
+      "destination": "/websites/medical.html"
+    },
+    {
+      "source": "/websites/how-it-works",
+      "destination": "/websites/how-it-works.html"
+    },
+    {
+      "source": "/websites/whats-included",
+      "destination": "/websites/whats-included.html"
+    },
+    {
+      "source": "/websites/start",
+      "destination": "/websites/start.html"
     }
   ],
   "headers": [

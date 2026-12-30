@@ -2,6 +2,18 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-30 · Websites you own: six service pages, start form, articles linked
+
+Aneil said on 29 Dec "Let's move forward with publishing this" for the website service pages designed in Figma (brand hub, page "Websites service pages (14 Dec)"), and to make every Four Doors article point to them.
+- New websites/: index.html (overview), brand.html (brand + website for DFW, TechHive logo and Todd Stewart's quote), medical.html, how-it-works.html, whats-included.html, start.html. Light paper theme in assets/websites/websites.css; site nav, a "Websites you own" subnav and the v3 footer.
+- Icons are real Lucide SVGs and Simple Icons marks, inline, so they stay sharp. Press logos (GitHub, Cloudflare, Google Workspace, Claude) and client logos in assets/websites/logos/.
+- Copy is AI-agnostic per Aneil's Figma comments ("Your AI": Claude, ChatGPT, Gemini or Copilot, shown as name chips; OpenAI's brand page asks for words, not its logo). No prices for Aneil's work anywhere; What's included lists the providers' own running costs. Every call is a 30-minute call (cal.com/aneil-razvi/talk), the only matching event type.
+- assets/websites/websites.js: cards reveal on scroll, the hero stack has a light parallax (off with reduced motion), and the start form posts to /api/lead with source "websites".
+- api/lead.js: new "websites" branch. The visitor gets a short receipt; hi@ gets every answer ("Website lead: ...").
+- vercel.json: clean paths /websites/brand, /medical, /how-it-works, /whats-included, /start. sitemap.xml: six URLs. llms.txt: a "Websites you own" section.
+- Work With Me subnav on six pages gains "Websites".
+- The five Four Doors posts each end with a line pointing to /websites/ or /websites/brand.html (Door 2's link moved off work-with-me.html). feed.xml and llms-full.txt rebuilt; blog_sync.py changed nothing else.
+
 ## 2026-12-30 · Blog: TechHive named in The Four Doors
 
 Todd Stewart said yes on 29 Dec ("Absolutely") to naming TechHive and quoting him.
