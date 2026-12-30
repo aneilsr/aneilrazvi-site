@@ -74,7 +74,7 @@ nav.site-nav.scrolled{background:rgba(7,12,18,.9);-webkit-backdrop-filter:blur(1
 
 /* ---------- one footer for every page ---------- */
 .v3-footer{background:#060A0F;border-top:1px solid rgba(255,255,255,.09);color:rgba(255,255,255,.55);padding:56px 5% 34px;font:400 14px/1.6 'Inter',sans-serif}
-.v3-footer .v3f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;max-width:1240px;margin:0 auto;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
+.v3-footer .v3f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:36px;max-width:1240px;margin:0 auto;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.08)}
 .v3-footer .v3f-brand{font-family:'DM Serif Display',serif;font-size:1.35rem;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .v3-footer .v3f-brand img{width:28px;height:28px;border-radius:6px}
 .v3-footer .v3f-brand b{font-weight:400;color:var(--teal)}

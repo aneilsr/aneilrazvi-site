@@ -2,6 +2,20 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-30 · Menus split by visitor: Design Leadership and Brand & Websites
+
+Aneil saw the menu swap on his phone (Work With Me, then Websites, replaced the menu under the top bar) and asked to re-architect it. He picked the name Brand & Websites, approved the mockups on 30 Dec, and said to change the website.
+- Top menu on every page: Portfolio, Design Leadership, Brand & Websites, Speaking, Course, About, Blog, then Let's Talk. Home is the logo. Each section owns one menu and no page sits in two, so the swap cannot happen.
+- Work With Me is renamed Design Leadership (title, og and twitter titles, breadcrumbs, eyebrow). Same address: work-with-me.html. A check of design leaders' own sites (Andy Budd, Andy Polaine, Tollady, Design Dept) found none using "Work with me"; each names the offer.
+- Design Leadership menu: Engagements, Fractional head of design, Workshops, Design maturity, AI readiness, plus a Book a call button. Websites left it. If I Had AI Then moved to the Course menu.
+- Brand & Websites menu label on the six websites pages.
+- Home: a "What brings you here?" strip under the hero with two cards (hiring design leadership, or a brand or website for a business), plus links to the portfolio and the course. In-page tab 01 now reads Design leadership. The rest of the home page is unchanged.
+- Contact: two paths above the booking card (hiring a leader or speaker, or a brand or website).
+- Footer: Design leadership and Brand & Websites columns; v3.css footer grid now 5 columns (2 on phones).
+- Blog generator (_source/linkedin-import/build.py NAV, v3ify.py) updated so rebuilds keep the new menu; a full rebuild matched all 29 live posts byte for byte.
+- Every URL is unchanged, so links already sent (résumés, emails, LinkedIn) still work.
+- sitemap.xml lastmod updated for home, work-with-me, workshops, fractional-head-of-design, contact.
+
 ## 2026-12-30 · Websites you own: six service pages, start form, articles linked
 
 Aneil said on 29 Dec "Let's move forward with publishing this" for the website service pages designed in Figma (brand hub, page "Websites service pages (14 Dec)"), and to make every Four Doors article point to them.
