@@ -2,6 +2,13 @@
 
 Newest first. One entry per shipped push, with the proof it works on production.
 
+## 2026-12-30 · Blog: TechHive named in The Four Doors
+
+Todd Stewart said yes on 29 Dec ("Absolutely") to naming TechHive and quoting him.
+- blog/door-3-workflow.html: the client is now TechHive, with Todd's words as a blockquote, credited "Todd Stewart, TechHive's president".
+- blog/four-doors.html: the Door 3 teaser names TechHive.
+- feed.xml and llms-full.txt rebuilt. blog_sync.py: no other changes.
+
 ## 2026-12-30 · Blog: The Four Doors, a five-part series, published here first
 
 Aneil asked on 30 Dec to put all five pieces on the site today, ahead of the LinkedIn release by the end of the year.

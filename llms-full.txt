@@ -38,7 +38,7 @@ Read it: Door 2, Making It Work Without Writing the Code .
 
 The workflow door. A customer asks for a refund. Someone has to design what happens next.
 
-My own business outreach runs on a workflow like this. So does a client's holiday mail, which he sent from his phone while walking his dog. The design decision in both is the same: where does a person check?
+My own business outreach runs on a workflow like this. So does TechHive’s holiday mail, which its president sent from his phone while walking his dog. The design decision in both is the same: where does a person check?
 
 Read it: Door 3, Designing What Happens Between the Screens .
 
@@ -248,9 +248,13 @@ The automation does the boring part. The approval step is the design.
 
 ### A workflow a client runs from a walk
 
-I built a brand package for a client who runs a technology company: a new logo, guidelines, templates, and a brand file their AI reads.
+I built a brand package for TechHive: a rebuilt logo, guidelines, templates, and a brand file their AI reads.
 
-The best proof came at the holidays. He forwarded my email to the address his AI can read, told it to use the holiday template, and sent his holiday notes from his phone while walking his dog.
+The best proof came at the holidays, when Todd Stewart, TechHive’s president, sent his holiday notes from his phone. In his words:
+
+“I forwarded your email to the email that Claude can read and told it to find your email and use the template. Did it with Duet while walking the dog.”
+
+“I forwarded your email to the email that Claude can read and told it to find your email and use the template. Did it with Duet while walking the dog.”
 
 He didn't open a design tool. He didn't wait on me. The brand was already in the workflow.
 
